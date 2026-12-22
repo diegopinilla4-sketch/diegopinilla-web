@@ -5,11 +5,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Diego Pinilla Murcia | Gobernanza Territorial y Prospectiva</title>
+  <title>Diego Pinilla Murcia | DP Consultoría Territorial</title>
 
-  <meta name="description" content="Diego Pinilla Murcia. Consultoría en gobernanza territorial, prospectiva, democracia, planeación estratégica y fortalecimiento institucional. Marco GTD-P.">
+  <meta name="description" content="Consultoría en gobernanza territorial, planeación estratégica, prospectiva, gestión ambiental, fortalecimiento institucional y desarrollo de proyectos. Diego Pinilla Murcia.">
 
   <meta name="author" content="Diego Pinilla Murcia">
+  <meta name="theme-color" content="#12334a">
 
   <style>
     :root {
@@ -53,9 +54,9 @@
 
     .top-header {
       background: var(--white);
-      border-top: 5px solid var(--green);
+      border-top: 4px solid var(--green);
       border-bottom: 1px solid var(--line);
-      padding: 20px 7%;
+      padding: 17px 7%;
     }
 
     .header-inner {
@@ -63,19 +64,16 @@
       margin: 0 auto;
       display: flex;
       align-items: center;
-      gap: 15px;
+      gap: 17px;
     }
 
     .logo-container {
-      width: 48px;
-      height: 48px;
+      width: 58px;
+      height: 58px;
       flex-shrink: 0;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: var(--white);
-      border-radius: 7px;
-      overflow: hidden;
     }
 
     .logo-container img {
@@ -90,8 +88,8 @@
       font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
       font-size: 25px;
       font-weight: 850;
-      letter-spacing: -0.5px;
-      line-height: 1.1;
+      letter-spacing: -0.6px;
+      line-height: 1.15;
     }
 
     .brand-name span {
@@ -100,10 +98,11 @@
 
     .brand-subtitle {
       color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 1.4px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.8px;
       text-transform: uppercase;
-      margin-top: 5px;
+      margin-top: 7px;
     }
 
     /* NAVEGACIÓN */
@@ -123,7 +122,7 @@
       padding: 0 7%;
       display: flex;
       align-items: center;
-      gap: 27px;
+      gap: 26px;
       min-height: 54px;
       overflow-x: auto;
       scrollbar-width: thin;
@@ -144,12 +143,12 @@
       border-bottom-color: var(--green);
     }
 
-    /* PORTADA PRINCIPAL */
+    /* PORTADA */
 
     .hero {
       background: var(--navy-dark);
       color: var(--white);
-      padding: 105px 7% 110px;
+      padding: 100px 7% 105px;
       position: relative;
       overflow: hidden;
     }
@@ -199,8 +198,43 @@
       color: #e0e8ed;
       font-size: 19px;
       line-height: 1.7;
-      max-width: 790px;
+      max-width: 810px;
       margin: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 32px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 1px solid var(--green-light);
+      border-radius: 3px;
+      background: var(--green-light);
+      color: var(--navy-dark);
+      font-size: 14px;
+      font-weight: 800;
+      transition: 0.2s ease;
+    }
+
+    .hero-button:hover {
+      background: #a1c466;
+      color: var(--navy-dark);
+    }
+
+    .hero-button.secondary {
+      background: transparent;
+      border-color: rgba(255,255,255,0.55);
+      color: var(--white);
+    }
+
+    .hero-button.secondary:hover {
+      background: rgba(255,255,255,0.1);
+      border-color: var(--white);
     }
 
     .hero-line {
@@ -252,13 +286,13 @@
     }
 
     .section-intro {
-      max-width: 850px;
+      max-width: 880px;
       font-size: 17px;
       color: #515c63;
       margin-bottom: 35px;
     }
 
-    /* PROBLEMA QUE ABORDO */
+    /* PROPÓSITO */
 
     .problem-section {
       background: var(--background);
@@ -267,7 +301,7 @@
     .problem-content {
       border-left: 4px solid var(--green);
       padding: 8px 0 8px 25px;
-      max-width: 920px;
+      max-width: 940px;
     }
 
     .problem-content p {
@@ -334,7 +368,9 @@
       transition: 0.2s ease;
     }
 
-    .pillar:hover {
+    .pillar:hover,
+    .project-card:hover,
+    .service-card:hover {
       transform: translateY(-3px);
       box-shadow: 0 8px 22px rgba(18, 51, 74, 0.07);
     }
@@ -360,7 +396,7 @@
       margin: 0;
     }
 
-    /* PENSAMIENTO Y ANÁLISIS */
+    /* PENSAMIENTO */
 
     .thinking-section {
       background: var(--white);
@@ -422,6 +458,7 @@
       border-left: 4px solid var(--green);
       display: flex;
       flex-direction: column;
+      transition: 0.2s ease;
     }
 
     .project-category {
@@ -442,7 +479,11 @@
       color: #56616a;
       font-size: 15px;
       line-height: 1.75;
-      margin: 0;
+      margin: 0 0 12px;
+    }
+
+    .project-card p:last-child {
+      margin-bottom: 0;
     }
 
     .territory-note {
@@ -460,36 +501,106 @@
       color: #e7eef1;
     }
 
-    /* ACOMPAÑAMIENTO */
+    /* SERVICIOS */
 
-    .support-section {
+    .services-section {
       background: var(--white);
     }
 
-    .support-grid {
+    .services-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      margin-top: 30px;
+      gap: 22px;
+      margin-top: 35px;
     }
 
-    .support-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 13px;
-      padding: 18px 20px;
-      background: var(--background);
+    .service-card {
+      background: var(--white);
       border: 1px solid var(--line);
-      border-radius: 4px;
-      color: var(--navy);
-      font-weight: 600;
+      border-radius: 5px;
+      padding: 28px;
+      border-top: 3px solid var(--green);
+      transition: 0.2s ease;
+      display: flex;
+      flex-direction: column;
     }
 
-    .support-mark {
+    .service-number {
       color: var(--green);
-      font-size: 19px;
+      font-size: 12px;
       font-weight: 800;
-      line-height: 1.2;
+      letter-spacing: 1.5px;
+      margin-bottom: 13px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 12px;
+      font-size: 21px;
+    }
+
+    .service-card p {
+      color: #56616a;
+      font-size: 15px;
+      line-height: 1.75;
+      margin-bottom: 15px;
+    }
+
+    .service-detail {
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+      margin-top: auto;
+    }
+
+    .service-detail strong {
+      display: block;
+      color: var(--navy);
+      font-size: 12px;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+
+    .service-detail p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .service-audience {
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      margin-top: 15px;
+    }
+
+    .services-note {
+      margin-top: 30px;
+      padding: 25px 28px;
+      background: var(--soft-green);
+      border-left: 4px solid var(--green);
+      color: var(--navy);
+    }
+
+    .services-note p {
+      margin: 0;
+      line-height: 1.75;
+    }
+
+    .services-cta {
+      margin-top: 28px;
+    }
+
+    .text-link {
+      display: inline-block;
+      color: var(--green);
+      font-weight: 800;
+      border-bottom: 1px solid var(--green);
+      padding-bottom: 3px;
+    }
+
+    .text-link:hover {
+      color: var(--navy);
+      border-color: var(--navy);
     }
 
     /* CONTACTO */
@@ -502,7 +613,7 @@
       background: var(--navy);
       color: var(--white);
       border-radius: 5px;
-      padding: 38px;
+      padding: 40px;
       margin-top: 25px;
     }
 
@@ -526,6 +637,10 @@
       color: #b8d98a;
       font-weight: 700;
       overflow-wrap: anywhere;
+    }
+
+    .contact-links a:hover {
+      color: var(--white);
     }
 
     /* PIE DE PÁGINA */
@@ -564,38 +679,38 @@
 
     /* RESPONSIVE */
 
-    @media (max-width: 800px) {
+    @media (max-width: 850px) {
       .pillars {
         grid-template-columns: repeat(2, 1fr);
       }
 
       .profile-layout {
-        grid-template-columns: 210px 1fr;
+        grid-template-columns: 220px 1fr;
         gap: 30px;
-      }
-
-      .nav-inner {
-        gap: 22px;
       }
     }
 
     @media (max-width: 600px) {
       .top-header {
-        padding: 16px 6%;
+        padding: 15px 6%;
+      }
+
+      .header-inner {
+        gap: 13px;
       }
 
       .logo-container {
-        width: 43px;
-        height: 43px;
+        width: 49px;
+        height: 49px;
       }
 
       .brand-name {
-        font-size: 20px;
+        font-size: 19px;
       }
 
       .brand-subtitle {
         font-size: 9px;
-        letter-spacing: 1px;
+        letter-spacing: 1.3px;
       }
 
       .nav-inner {
@@ -619,6 +734,11 @@
         font-size: 16px;
       }
 
+      .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
       section {
         padding: 55px 7%;
       }
@@ -638,16 +758,26 @@
 
       .pillars,
       .projects-grid,
-      .support-grid {
+      .services-grid {
         grid-template-columns: 1fr;
       }
 
-      .project-card {
+      .project-card,
+      .service-card {
         padding: 23px;
       }
 
       .contact-panel {
         padding: 27px 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
       }
     }
   </style>
@@ -668,6 +798,7 @@
       <div class="brand-name">
         DP <span>CONSULTORÍA TERRITORIAL</span>
       </div>
+
       <div class="brand-subtitle">
         Diego Pinilla Murcia
       </div>
@@ -676,16 +807,16 @@
   </div>
 </header>
 
-<!-- MENÚ -->
+<!-- NAVEGACIÓN -->
 
-<nav>
+<nav aria-label="Navegación principal">
   <div class="nav-inner">
     <a href="#inicio">Inicio</a>
     <a href="#perfil">Perfil</a>
     <a href="#gtdp">Marco GTD-P</a>
     <a href="#pensamiento">Pensamiento</a>
     <a href="#portafolio">Trabajo territorial</a>
-    <a href="#acompanamiento">Acompañamiento</a>
+    <a href="#acompanamiento">Servicios</a>
     <a href="#contacto">Contacto</a>
   </div>
 </nav>
@@ -704,17 +835,28 @@
     </h1>
 
     <p>
-      Acompaño a territorios e instituciones a tomar decisiones estratégicas
-      informadas, legítimas y sostenibles, integrando prospectiva, democracia
-      y criterio técnico.
+      Acompaño a entidades públicas y organizaciones en la planeación
+      estratégica, el fortalecimiento institucional y la gestión de proyectos,
+      para convertir desafíos territoriales en decisiones informadas
+      y resultados sostenibles.
     </p>
+
+    <div class="hero-actions">
+      <a class="hero-button" href="#acompanamiento">
+        Conoce los servicios
+      </a>
+
+      <a class="hero-button secondary" href="#portafolio">
+        Explora mi experiencia
+      </a>
+    </div>
 
     <div class="hero-line"></div>
 
   </div>
 </header>
 
-<!-- PROBLEMA QUE ABORDO -->
+<!-- PROPÓSITO PROFESIONAL -->
 
 <section class="problem-section">
   <div class="section-inner">
@@ -724,20 +866,25 @@
     <h2>El problema que abordo</h2>
 
     <div class="problem-content">
+
       <p>
         Muchos territorios enfrentan dificultades para convertir sus recursos,
         capacidades e instrumentos de planificación en decisiones coherentes
-        y resultados sostenibles. Las respuestas reactivas, la fragmentación
-        institucional y la falta de visión de largo plazo limitan las
-        posibilidades de desarrollo.
+        y resultados sostenibles. La fragmentación institucional, las
+        respuestas reactivas y la limitada articulación entre planeación
+        e inversión pública reducen la capacidad de orientar procesos
+        de desarrollo de largo plazo.
       </p>
 
       <p>
-        Mi trabajo se centra en fortalecer la toma de decisiones públicas,
-        articulando gobernanza, planeación estratégica, prospectiva y
-        capacidades institucionales para orientar transformaciones
-        territoriales con sentido y continuidad.
+        Mi trabajo se concentra en fortalecer la calidad de las decisiones
+        públicas y organizacionales, mediante análisis técnico, planeación
+        estratégica, prospectiva y articulación institucional. El propósito
+        es contribuir a que los territorios y las organizaciones desarrollen
+        capacidades para interpretar sus desafíos, establecer prioridades
+        y gestionar transformaciones con continuidad.
       </p>
+
     </div>
 
   </div>
@@ -772,24 +919,26 @@
         </p>
 
         <p>
-          Mi trayectoria combina experiencia en el sector público,
-          análisis territorial, planeación estratégica y acompañamiento
-          institucional. He participado en procesos de gestión pública,
-          formulación y evaluación de proyectos, sostenibilidad y
-          fortalecimiento de capacidades territoriales.
+          Mi trayectoria integra experiencia en el sector público,
+          gestión ambiental, análisis territorial, planeación estratégica
+          y acompañamiento institucional. He participado en procesos
+          relacionados con la gestión de autoridades ambientales,
+          la administración pública municipal, la formulación y evaluación
+          de proyectos y el fortalecimiento de organizaciones.
         </p>
 
         <p>
-          Trabajo desde una perspectiva independiente, integrando rigor
-          técnico, ética pública, análisis interdisciplinario y visión
-          de largo plazo.
+          Mi ejercicio profesional articula conocimiento técnico,
+          comprensión institucional y análisis interdisciplinario.
+          Trabajo desde una perspectiva independiente, con rigor,
+          responsabilidad y visión de largo plazo.
         </p>
 
         <div class="profile-highlight">
           Mi interés profesional se concentra en mejorar la calidad de las
-          decisiones públicas y fortalecer las capacidades que permiten
-          construir territorios con mayor autonomía, sostenibilidad y
-          oportunidades de desarrollo.
+          decisiones públicas y fortalecer las capacidades institucionales
+          que permiten construir territorios con mayor autonomía,
+          sostenibilidad y oportunidades de desarrollo.
         </div>
 
       </div>
@@ -809,9 +958,11 @@
 
     <p class="section-intro">
       El marco <strong>Gobernanza Territorial Democrática y Prospectiva
-      (GTD-P)</strong> es una herramienta para ordenar decisiones públicas
-      complejas en contextos reales, fortalecer las capacidades institucionales
+      (GTD-P)</strong> es una herramienta para comprender y ordenar
+      decisiones públicas complejas, fortalecer capacidades institucionales
       y articular la visión de futuro con la gestión territorial.
+      Integra criterios técnicos, políticos y prospectivos para mejorar
+      la orientación estratégica de los procesos de desarrollo.
     </p>
 
     <div class="pillars">
@@ -839,7 +990,7 @@
         <strong>Prospectiva territorial</strong>
         <p>
           Interpretación de tendencias, construcción de escenarios
-          y visión de largo plazo aplicada al presente.
+          y visión de largo plazo aplicada a las decisiones presentes.
         </p>
       </div>
 
@@ -876,10 +1027,10 @@
     <h2>Pensamiento y análisis</h2>
 
     <p class="section-intro">
-      Publico análisis estratégicos sobre gobernanza territorial,
-      descentralización, democracia, planeación prospectiva y decisión
-      pública. Un espacio para examinar los desafíos institucionales
-      y territoriales de Colombia.
+      Análisis sobre gobernanza territorial, descentralización, democracia,
+      planeación prospectiva y gestión pública. Un espacio de reflexión
+      sobre los desafíos institucionales y territoriales de Colombia,
+      desde una perspectiva crítica, técnica y propositiva.
     </p>
 
     <ul class="articles-list">
@@ -955,143 +1106,383 @@
     <h2>Trabajo territorial</h2>
 
     <p class="section-intro">
-      He participado en procesos de fortalecimiento institucional,
-      planeación y desarrollo territorial en municipios y organizaciones
-      de Boyacá, integrando gestión pública, sostenibilidad, articulación
-      de actores y construcción de capacidades locales.
+      Experiencia en procesos de gestión pública, autoridad ambiental,
+      planeación institucional y desarrollo territorial. Un recorrido
+      profesional que integra la gestión de asuntos ambientales,
+      el fortalecimiento de capacidades organizacionales y la
+      articulación de actores en distintos contextos territoriales.
     </p>
 
     <div class="projects-grid">
 
       <div class="project-card">
-        <div class="project-category">Gobernanza y planeación</div>
+
+        <div class="project-category">
+          Gobernanza y planeación municipal
+        </div>
 
         <h3>Piloto GTD-P | Santa Sofía, Boyacá</h3>
 
         <p>
-          Proceso demostrativo orientado al fortalecimiento de la toma
-          de decisiones estratégicas en el ámbito municipal, integrando
-          planeación, análisis territorial, articulación institucional
-          y visión prospectiva.
+          Experiencia en dirección de procesos de planeación y gestión
+          pública municipal, con énfasis en el fortalecimiento de la toma
+          de decisiones estratégicas, la articulación institucional
+          y la integración entre planeación e inversión pública.
         </p>
+
+        <p>
+          Desarrollo de un proceso demostrativo de aplicación del enfoque
+          de Gobernanza Territorial Democrática y Prospectiva, orientado
+          a incorporar análisis territorial y visión de largo plazo
+          en la gestión municipal.
+        </p>
+
       </div>
 
       <div class="project-card">
-        <div class="project-category">Gestión ambiental municipal</div>
+
+        <div class="project-category">
+          Gestión ambiental municipal
+        </div>
 
         <h3>PGIRS | Caldas, Boyacá</h3>
 
         <p>
           Implementación del Plan de Gestión Integral de Residuos Sólidos,
           mediante acciones de educación ambiental, separación en la fuente,
-          aprovechamiento, jornadas de recolección y fortalecimiento de
-          la gestión municipal de residuos.
+          aprovechamiento, jornadas de recolección y fortalecimiento
+          de la gestión municipal de residuos.
         </p>
+
+        <p>
+          Acompañamiento a la ejecución de acciones e indicadores del
+          instrumento de planificación, con énfasis en la articulación
+          institucional y la participación ciudadana.
+        </p>
+
       </div>
 
       <div class="project-card">
-        <div class="project-category">Fortalecimiento institucional y sostenibilidad</div>
 
-        <h3>Corporación Boyapaz | Planeación y gestión estratégica</h3>
+        <div class="project-category">
+          Autoridad ambiental y gestión pública ambiental
+        </div>
+
+        <h3>CAR Cundinamarca | Gestión ambiental regional</h3>
+
+        <p>
+          Experiencia profesional en el ámbito de una autoridad ambiental
+          regional, con aproximación a los procesos técnicos y administrativos
+          que respaldan el ejercicio de sus competencias de administración,
+          evaluación, seguimiento y control ambiental.
+        </p>
+
+        <p>
+          Participación en asuntos relacionados con la gestión de recursos
+          naturales, la evaluación de situaciones ambientales y el soporte
+          técnico de actuaciones administrativas, dentro del marco de las
+          funciones propias de la autoridad ambiental.
+        </p>
+
+        <p>
+          Esta experiencia aporta una comprensión institucional de la
+          regulación ambiental, la gestión de expedientes y la relación
+          entre el conocimiento técnico, las decisiones administrativas
+          y la protección de los recursos naturales.
+        </p>
+
+      </div>
+
+      <div class="project-card">
+
+        <div class="project-category">
+          Planeación y fortalecimiento institucional
+        </div>
+
+        <h3>Corporación Boyapaz | Gestión estratégica</h3>
 
         <p>
           Acompañamiento técnico y estratégico a procesos de planeación,
           formulación y gestión de proyectos de desarrollo y paz,
-          fortalecimiento institucional y articulación de alianzas
-          para la movilización de recursos y la sostenibilidad organizacional.
+          fortalecimiento institucional, articulación de alianzas
+          y movilización de recursos para iniciativas de sostenibilidad
+          y transformación territorial.
         </p>
 
         <p>
           Participación en el diseño y fortalecimiento del Sistema Integrado
           de Planeación y Gestión, así como en el codiseño del Observatorio
-          Boyapaz y de un sistema de medición y seguimiento de indicadores
-          para mejorar la gestión de información, el monitoreo de resultados
-          y la toma de decisiones institucionales.
+          Boyapaz y de un sistema de medición y seguimiento de indicadores.
+          Estos procesos contribuyen a organizar la información institucional,
+          monitorear resultados y fortalecer la toma de decisiones.
         </p>
+
       </div>
 
       <div class="project-card">
-        <div class="project-category">Turismo y desarrollo regional</div>
+
+        <div class="project-category">
+          Turismo y desarrollo regional
+        </div>
 
         <h3>Turismo comunitario y desarrollo territorial | Boyacá</h3>
 
         <p>
-          Acompañamiento y reflexión estratégica sobre el potencial del
-          turismo como actividad de desarrollo territorial, articulando
-          patrimonio cultural, naturaleza, identidad local, participación
-          comunitaria y generación de oportunidades económicas.
+          Trabajo en torno al potencial del turismo como actividad de
+          desarrollo territorial, articulando patrimonio cultural,
+          naturaleza, identidad local, participación comunitaria
+          y generación de oportunidades económicas.
         </p>
 
         <p>
           Esta línea incorpora el trabajo de turismo en Chiquinquirá,
           con énfasis en su potencial como nodo de articulación turística
           regional, y experiencias de turismo comunitario y de naturaleza
-          en territorios de Boyacá, incluida la Serranía de Las Quinchas.
+          en Boyacá, incluida la Serranía de Las Quinchas.
         </p>
+
       </div>
 
     </div>
 
     <div class="territory-note">
       <p>
-        Estas experiencias reflejan una perspectiva de desarrollo territorial
-        que conecta las capacidades institucionales, la planeación estratégica,
-        la sostenibilidad y las oportunidades económicas locales. El territorio
-        requiere decisiones articuladas, conocimiento de sus dinámicas y
-        organizaciones capaces de convertir sus potencialidades en resultados.
+        Las experiencias desarrolladas en estos contextos permiten integrar
+        distintas perspectivas de la gestión territorial: la administración
+        pública, el ejercicio de la autoridad ambiental, la planeación
+        institucional, la sostenibilidad y la dinamización de oportunidades
+        económicas locales. Esta visión reconoce que los resultados
+        territoriales dependen de la capacidad de las instituciones
+        y organizaciones para articular conocimiento, decisiones y acción.
       </p>
     </div>
 
   </div>
 </section>
 
-<!-- ACOMPAÑAMIENTO -->
+<!-- SERVICIOS PROFESIONALES -->
 
-<section id="acompanamiento" class="support-section">
+<section id="acompanamiento" class="services-section">
   <div class="section-inner">
 
-    <div class="section-label">Servicios profesionales</div>
+    <div class="section-label">Portafolio de servicios profesionales</div>
 
-    <h2>Acompañamiento</h2>
+    <h2>Servicios y acompañamiento</h2>
 
     <p class="section-intro">
-      Acompaño a entidades públicas, organizaciones y actores territoriales
-      en procesos que requieren análisis, orientación técnica y fortalecimiento
-      de capacidades para mejorar la calidad de sus decisiones.
+      Desarrollo servicios de consultoría y acompañamiento técnico
+      dirigidos a entidades públicas, autoridades ambientales,
+      organizaciones sociales y empresas. Cada proceso se estructura
+      de acuerdo con las necesidades del cliente, el contexto institucional
+      y los objetivos que se buscan alcanzar.
     </p>
 
-    <div class="support-grid">
+    <div class="services-grid">
 
-      <div class="support-item">
-        <span class="support-mark">01</span>
-        <span>Acompañamiento a decisiones estratégicas territoriales</span>
-      </div>
+      <!-- SERVICIO 1 -->
 
-      <div class="support-item">
-        <span class="support-mark">02</span>
-        <span>Planeación estratégica y prospectiva territorial</span>
-      </div>
+      <article class="service-card">
 
-      <div class="support-item">
-        <span class="support-mark">03</span>
-        <span>Sistemas de priorización de inversión pública</span>
-      </div>
+        <div class="service-number">01 · PLANEACIÓN Y PROSPECTIVA</div>
 
-      <div class="support-item">
-        <span class="support-mark">04</span>
-        <span>Fortalecimiento institucional y gestión organizacional</span>
-      </div>
+        <h3>Planeación estratégica y desarrollo territorial</h3>
 
-      <div class="support-item">
-        <span class="support-mark">05</span>
-        <span>Formulación y evaluación de proyectos de desarrollo</span>
-      </div>
+        <p>
+          Asesoría para formular, revisar y fortalecer instrumentos
+          de planeación, orientar prioridades institucionales y articular
+          objetivos, programas, inversión y resultados. Incorporación
+          de análisis territorial y prospectiva para mejorar la
+          orientación estratégica de las decisiones.
+        </p>
 
-      <div class="support-item">
-        <span class="support-mark">06</span>
-        <span>Sistemas de información, indicadores y seguimiento a resultados</span>
-      </div>
+        <div class="service-detail">
+          <strong>Productos y entregables</strong>
+          <p>
+            Diagnósticos estratégicos, análisis territorial, documentos
+            de planeación, escenarios prospectivos, matrices de
+            priorización y hojas de ruta institucionales.
+          </p>
+        </div>
 
+        <div class="service-audience">
+          Entidades territoriales · Instituciones · Organizaciones
+        </div>
+
+      </article>
+
+      <!-- SERVICIO 2 -->
+
+      <article class="service-card">
+
+        <div class="service-number">02 · FORTALECIMIENTO INSTITUCIONAL</div>
+
+        <h3>Gestión organizacional y sistemas institucionales</h3>
+
+        <p>
+          Acompañamiento en el diseño, ajuste y fortalecimiento de
+          sistemas de planeación y gestión, modelos de seguimiento,
+          instrumentos de gestión organizacional y mecanismos de
+          articulación entre dependencias y equipos de trabajo.
+        </p>
+
+        <div class="service-detail">
+          <strong>Productos y entregables</strong>
+          <p>
+            Diagnósticos institucionales, modelos de gestión,
+            matrices de articulación, planes de mejoramiento,
+            instrumentos de seguimiento y propuestas de fortalecimiento
+            de capacidades.
+          </p>
+        </div>
+
+        <div class="service-audience">
+          Entidades públicas · ONG · Fundaciones · Empresas
+        </div>
+
+      </article>
+
+      <!-- SERVICIO 3 -->
+
+      <article class="service-card">
+
+        <div class="service-number">03 · GESTIÓN AMBIENTAL</div>
+
+        <h3>Consultoría ambiental y asuntos de autoridad ambiental</h3>
+
+        <p>
+          Acompañamiento técnico en gestión ambiental, evaluación de
+          obligaciones y situaciones ambientales, análisis documental
+          de expedientes y preparación de conceptos especializados
+          relacionados con procedimientos y actuaciones administrativas
+          de carácter ambiental.
+        </p>
+
+        <div class="service-detail">
+          <strong>Productos y entregables</strong>
+          <p>
+            Diagnósticos de cumplimiento ambiental, conceptos técnicos,
+            análisis de expedientes, evaluaciones documentales,
+            acompañamiento en trámites y revisión de obligaciones
+            ambientales aplicables.
+          </p>
+        </div>
+
+        <div class="service-audience">
+          Empresas · Actividades productivas · Entidades públicas
+        </div>
+
+      </article>
+
+      <!-- SERVICIO 4 -->
+
+      <article class="service-card">
+
+        <div class="service-number">04 · PROYECTOS Y FINANCIACIÓN</div>
+
+        <h3>Formulación y gestión estratégica de proyectos</h3>
+
+        <p>
+          Estructuración y acompañamiento de iniciativas de desarrollo,
+          sostenibilidad, fortalecimiento institucional y transformación
+          territorial. Apoyo en la identificación de oportunidades de
+          financiación, formulación de propuestas y articulación de
+          aliados estratégicos.
+        </p>
+
+        <div class="service-detail">
+          <strong>Productos y entregables</strong>
+          <p>
+            Perfiles y documentos de proyecto, marcos lógicos,
+            presupuestos, planes de trabajo, análisis de convocatorias,
+            propuestas técnicas y estrategias de financiación.
+          </p>
+        </div>
+
+        <div class="service-audience">
+          ONG · Fundaciones · Municipios · Empresas · Cooperación
+        </div>
+
+      </article>
+
+      <!-- SERVICIO 5 -->
+
+      <article class="service-card">
+
+        <div class="service-number">05 · INFORMACIÓN Y RESULTADOS</div>
+
+        <h3>Observatorios, indicadores y sistemas de seguimiento</h3>
+
+        <p>
+          Diseño y fortalecimiento de sistemas de información para
+          organizar datos, medir avances, evaluar resultados y generar
+          información útil para la gestión institucional y la toma
+          de decisiones. Integración de indicadores y herramientas
+          de visualización.
+        </p>
+
+        <div class="service-detail">
+          <strong>Productos y entregables</strong>
+          <p>
+            Sistemas de indicadores, fichas técnicas, matrices de
+            seguimiento, modelos de observatorio, tableros de control,
+            informes de resultados y estructuras de gestión de información.
+          </p>
+        </div>
+
+        <div class="service-audience">
+          Entidades públicas · ONG · Programas · Organizaciones
+        </div>
+
+      </article>
+
+      <!-- SERVICIO 6 -->
+
+      <article class="service-card">
+
+        <div class="service-number">06 · TURISMO Y DESARROLLO REGIONAL</div>
+
+        <h3>Planeación turística y desarrollo territorial</h3>
+
+        <p>
+          Acompañamiento a procesos de identificación de potencialidades
+          turísticas, articulación de actores, estructuración de iniciativas
+          y fortalecimiento de propuestas de turismo comunitario,
+          cultural y de naturaleza, con enfoque de sostenibilidad
+          y desarrollo local.
+        </p>
+
+        <div class="service-detail">
+          <strong>Productos y entregables</strong>
+          <p>
+            Diagnósticos de potencial turístico, perfiles de proyectos,
+            propuestas de articulación territorial, estrategias de
+            fortalecimiento de iniciativas y documentos de planificación.
+          </p>
+        </div>
+
+        <div class="service-audience">
+          Municipios · Organizaciones comunitarias · Operadores · ONG
+        </div>
+
+      </article>
+
+    </div>
+
+    <div class="services-note">
+      <p>
+        <strong>Modalidad de trabajo.</strong>
+        Los servicios pueden desarrollarse mediante consultorías
+        especializadas, elaboración de conceptos y documentos técnicos,
+        acompañamiento institucional, asistencia profesional y procesos
+        de asesoría por productos o proyectos. El alcance, los entregables
+        y los tiempos se definen de acuerdo con cada necesidad.
+      </p>
+    </div>
+
+    <div class="services-cta">
+      <a class="text-link" href="#contacto">
+        Consultar disponibilidad y alcance de los servicios →
+      </a>
     </div>
 
   </div>
@@ -1104,19 +1495,20 @@
 
     <div class="contact-panel">
 
-      <div class="section-label">Conversemos</div>
+      <div class="section-label">Contacto profesional</div>
 
-      <h2>Contacto estratégico</h2>
+      <h2>Conversemos sobre tu proyecto</h2>
 
       <p>
-        Este espacio está pensado para conversaciones profesionales
-        relacionadas con gobernanza territorial, toma de decisiones públicas,
-        planeación estratégica, prospectiva y fortalecimiento institucional.
+        Si tu entidad, organización o empresa requiere acompañamiento
+        en planeación estratégica, gestión ambiental, fortalecimiento
+        institucional, formulación de proyectos o desarrollo territorial,
+        podemos conversar sobre el alcance y las alternativas de trabajo.
       </p>
 
       <div class="contact-links">
 
-        <a href="mailto:diegopinilla4@gmail.com">
+        <a href="mailto:diegopinilla4@gmail.com?subject=Consulta%20profesional%20-%20DP%20Consultor%C3%ADa%20Territorial">
           ✉ diegopinilla4@gmail.com
         </a>
 
@@ -1157,4 +1549,3 @@
 
 </body>
 </html>
-
