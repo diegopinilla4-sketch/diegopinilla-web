@@ -516,24 +516,63 @@
       transition: 0.2s ease;
     }
 
+    .service-heading {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 17px;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--green);
+      background: var(--soft-green);
+      border: 1px solid #dce9df;
+      border-radius: 6px;
+    }
+
+    .service-icon svg {
+      width: 25px;
+      height: 25px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-heading-content {
+      min-width: 0;
+    }
+
     .service-number {
       color: var(--green);
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 800;
-      letter-spacing: 1.5px;
-      margin-bottom: 13px;
+      letter-spacing: 1.3px;
+      line-height: 1.4;
+      margin: 2px 0 7px;
     }
 
     .service-card h3 {
-      margin-bottom: 12px;
-      font-size: 21px;
+      margin: 0;
+      font-size: 20px;
     }
 
     .service-card p {
       color: #56616a;
       font-size: 15px;
-      line-height: 1.8;
+      line-height: 1.75;
       margin: 0;
+    }
+
+    .service-card p + p {
+      margin-top: 10px;
     }
 
     .service-audience {
@@ -708,6 +747,21 @@
       .project-card,
       .service-card {
         padding: 23px;
+      }
+
+      .service-heading {
+        gap: 12px;
+      }
+
+      .service-icon {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+      }
+
+      .service-icon svg {
+        width: 23px;
+        height: 23px;
       }
 
       .contact-panel {
@@ -1183,28 +1237,33 @@
 
     <div class="services-grid">
 
-      <!-- GESTIÓN AMBIENTAL -->
+      <!-- 01. GESTIÓN AMBIENTAL -->
 
       <article class="service-card">
 
-        <div class="service-number">01 · GESTIÓN AMBIENTAL</div>
-
-        <h3>Gestión ambiental y cumplimiento normativo</h3>
+        <div class="service-heading">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 4C12 4 6 8 6 15a5 5 0 0 0 5 5c7 0 11-6 9-16Z"/>
+              <path d="M4 21c3-5 7-8 12-11"/>
+            </svg>
+          </div>
+          <div class="service-heading-content">
+            <div class="service-number">01 · GESTIÓN AMBIENTAL</div>
+            <h3>Gestión ambiental y cumplimiento normativo</h3>
+          </div>
+        </div>
 
         <p>
-          Asesoría en trámites y obligaciones ambientales, gestión de
-          permisos y autorizaciones, evaluación de cumplimiento normativo
-          y acompañamiento técnico en procedimientos ambientales.
-          Incluye análisis de expedientes, actuaciones administrativas
-          y procesos sancionatorios, así como estructuración de instrumentos
-          para la prevención, manejo y control de impactos ambientales.
+          Asesoría en permisos, autorizaciones, obligaciones y cumplimiento
+          ambiental. Análisis de expedientes, procedimientos administrativos
+          y sancionatorios, evaluación de impactos y formulación de instrumentos
+          de manejo y control.
         </p>
 
         <p>
-          También comprende diagnósticos ambientales, planes de manejo,
-          programas de uso eficiente y ahorro del agua, planes de
-          contingencia y estrategias de sostenibilidad para actividades
-          productivas.
+          Incluye diagnósticos, planes de manejo, PUEAA y estrategias de
+          sostenibilidad para actividades productivas.
         </p>
 
         <div class="service-audience">
@@ -1213,27 +1272,35 @@
 
       </article>
 
-      <!-- PLANEACIÓN ESTRATÉGICA -->
+      <!-- 02. PLANEACIÓN ESTRATÉGICA -->
 
       <article class="service-card">
 
-        <div class="service-number">02 · PLANEACIÓN ESTRATÉGICA</div>
-
-        <h3>Planeación estratégica y desarrollo territorial</h3>
+        <div class="service-heading">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"/>
+              <circle cx="12" cy="12" r="4"/>
+              <path d="m12 12 7-7"/>
+              <path d="M16 5h3v3"/>
+            </svg>
+          </div>
+          <div class="service-heading-content">
+            <div class="service-number">02 · PLANEACIÓN ESTRATÉGICA</div>
+            <h3>Planeación estratégica y desarrollo territorial</h3>
+          </div>
+        </div>
 
         <p>
-          Formulación, revisión y fortalecimiento de instrumentos de
-          planeación institucional y territorial. Análisis de capacidades,
-          prioridades y dinámicas territoriales para articular objetivos,
-          programas, inversión y resultados, incorporando herramientas
-          de prospectiva y orientación estratégica.
+          Formulación y fortalecimiento de instrumentos de planeación,
+          articulando objetivos, programas, inversión y resultados.
+          Incorporación de análisis territorial y prospectiva para orientar
+          prioridades y decisiones de largo plazo.
         </p>
 
         <p>
-          Acompañamiento en procesos de planificación municipal,
-          ordenamiento y desarrollo territorial, así como en la
-          identificación de oportunidades para fortalecer la gestión
-          y la competitividad de los territorios.
+          Acompañamiento a procesos de planificación municipal, ordenamiento
+          y desarrollo territorial.
         </p>
 
         <div class="service-audience">
@@ -1242,28 +1309,35 @@
 
       </article>
 
-      <!-- POLÍTICAS PÚBLICAS -->
+      <!-- 03. POLÍTICAS PÚBLICAS -->
 
       <article class="service-card">
 
-        <div class="service-number">03 · POLÍTICAS PÚBLICAS</div>
-
-        <h3>Formulación, evaluación y seguimiento de políticas públicas</h3>
+        <div class="service-heading">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M3 21h18"/>
+              <path d="M5 21V9h14v12"/>
+              <path d="m3 9 9-6 9 6"/>
+              <path d="M9 13v5M15 13v5"/>
+            </svg>
+          </div>
+          <div class="service-heading-content">
+            <div class="service-number">03 · POLÍTICAS PÚBLICAS</div>
+            <h3>Formulación, evaluación y seguimiento de políticas públicas</h3>
+          </div>
+        </div>
 
         <p>
-          Acompañamiento en el ciclo de las políticas públicas, desde
-          la identificación y análisis de problemáticas hasta la
-          formulación, implementación, seguimiento y evaluación.
-          Integración de evidencia, participación ciudadana y criterios
-          de viabilidad institucional para orientar intervenciones
-          pertinentes y sostenibles.
+          Análisis de problemáticas y acompañamiento en la formulación,
+          implementación, seguimiento y evaluación de políticas públicas,
+          con evidencia, participación y criterios de viabilidad institucional.
         </p>
 
         <p>
-          Incluye la formulación y actualización de planes, programas
-          e instrumentos sectoriales, el seguimiento a planes de desarrollo,
-          la rendición de cuentas y el fortalecimiento de espacios
-          de participación e incidencia ciudadana.
+          Formulación y actualización de planes y programas sectoriales,
+          seguimiento a planes de desarrollo y fortalecimiento de la
+          participación ciudadana.
         </p>
 
         <div class="service-audience">
@@ -1272,28 +1346,35 @@
 
       </article>
 
-      <!-- PROYECTOS Y FINANCIACIÓN -->
+      <!-- 04. GESTIÓN DE PROYECTOS Y FINANCIACIÓN -->
 
       <article class="service-card">
 
-        <div class="service-number">04 · GESTIÓN DE PROYECTOS Y FINANCIACIÓN</div>
-
-        <h3>Formulación y gestión de proyectos de inversión</h3>
+        <div class="service-heading">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <path d="M7 8h10M7 12h4M7 16h2"/>
+              <path d="m14 15 2 2 4-5"/>
+            </svg>
+          </div>
+          <div class="service-heading-content">
+            <div class="service-number">04 · GESTIÓN DE PROYECTOS Y FINANCIACIÓN</div>
+            <h3>Formulación y gestión de proyectos de inversión</h3>
+          </div>
+        </div>
 
         <p>
-          Identificación, formulación y estructuración de proyectos
-          de inversión pública y privada, con integración de componentes
-          técnicos, financieros, institucionales y normativos.
-          Acompañamiento a iniciativas de infraestructura, saneamiento
-          básico, ambiente, turismo, desarrollo social y otros sectores
-          estratégicos.
+          Identificación y estructuración de proyectos públicos y privados,
+          integrando componentes técnicos, financieros e institucionales
+          en sectores como ambiente, infraestructura, saneamiento, turismo
+          y desarrollo social.
         </p>
 
         <p>
-          Identificación y análisis de convocatorias, cooperación
-          internacional e interinstitucional, preparación de propuestas
-          y articulación de aliados para la movilización de recursos
-          destinados a iniciativas de desarrollo y sostenibilidad.
+          Gestión de convocatorias, cooperación y alianzas para preparar
+          propuestas y movilizar recursos hacia iniciativas de desarrollo
+          y sostenibilidad.
         </p>
 
         <div class="service-audience">
@@ -1302,28 +1383,35 @@
 
       </article>
 
-      <!-- GESTIÓN ORGANIZACIONAL -->
+      <!-- 05. GESTIÓN ORGANIZACIONAL -->
 
       <article class="service-card">
 
-        <div class="service-number">05 · GESTIÓN ORGANIZACIONAL</div>
-
-        <h3>Fortalecimiento institucional y gestión organizacional</h3>
+        <div class="service-heading">
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="5" r="2.5"/>
+              <circle cx="5" cy="18" r="2.5"/>
+              <circle cx="19" cy="18" r="2.5"/>
+              <path d="M12 7.5v4M5 15.5v-4h14v4"/>
+            </svg>
+          </div>
+          <div class="service-heading-content">
+            <div class="service-number">05 · GESTIÓN ORGANIZACIONAL</div>
+            <h3>Fortalecimiento institucional y gestión organizacional</h3>
+          </div>
+        </div>
 
         <p>
           Diseño y fortalecimiento de sistemas de planeación y gestión,
-          modelos de seguimiento, estructuras organizacionales y
-          mecanismos de coordinación institucional. Acompañamiento
-          a organizaciones en la definición de prioridades, optimización
-          de procesos y consolidación de capacidades para mejorar
-          su desempeño y sostenibilidad.
+          modelos de seguimiento, procesos organizacionales y mecanismos
+          de coordinación para mejorar el desempeño institucional.
         </p>
 
         <p>
-          Incluye el diseño de observatorios, sistemas de información
-          e indicadores, herramientas de monitoreo y evaluación,
-          fortalecimiento de esquemas asociativos territoriales
-          y articulación de equipos y actores institucionales.
+          Diseño de observatorios, sistemas de información e indicadores,
+          herramientas de monitoreo y evaluación, y fortalecimiento de
+          capacidades organizacionales.
         </p>
 
         <div class="service-audience">
@@ -1391,4 +1479,3 @@
 
 </body>
 </html>
-
