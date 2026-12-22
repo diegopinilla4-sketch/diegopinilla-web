@@ -4,12 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="Análisis de las Bases del Plan Nacional de Desarrollo 2026–2030: crecimiento económico, descentralización, asociatividad territorial, capacidad institucional y desafíos de ejecución.">
+
   <meta name="keywords" content="Plan Nacional de Desarrollo 2026-2030, planeación territorial, descentralización, asociatividad territorial, desarrollo regional, gestión pública, Colombia">
+
   <meta name="author" content="Diego Pinilla Murcia">
+
   <meta property="og:type" content="article">
   <meta property="og:title" content="Colombia 2026–2030: La patria milagro | Diego Pinilla">
   <meta property="og:description" content="Entre la visión de país y la capacidad de transformar los territorios.">
+
   <title>Colombia 2026–2030: La patria milagro | Diego Pinilla</title>
 
   <style>
@@ -17,89 +22,113 @@
       --navy: #12334a;
       --blue: #2a77bd;
       --green: #22935f;
-      --green-light: #85aa40;
-      --text: #263746;
-      --muted: #647583;
-      --line: #e2e9e8;
-      --background: #ffffff;
-      --soft: #f4f8f6;
+      --green-light: #78964b;
+      --text: #343b40;
+      --muted: #747b80;
+      --line: #e5e7e8;
+      --background: #f7f7f7;
+      --white: #ffffff;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
       background: var(--background);
       color: var(--text);
       font-family: "Nunito", "Segoe UI", Arial, sans-serif;
-      line-height: 1.78;
-      font-size: 17px;
+      line-height: 1.72;
+      font-size: 16px;
     }
 
-    .article-header {
-      background: linear-gradient(120deg, #10354a, #174c57);
-      color: white;
-      padding: 64px 24px 58px;
-      border-bottom: 6px solid var(--green-light);
+    .site-header {
+      background: var(--white);
+      border-top: 5px solid #f1f1f1;
+      border-bottom: 1px solid #e7e7e7;
+      padding: 22px 24px 20px;
     }
 
-    .header-inner, main, .article-footer {
-      max-width: 900px;
-      margin: auto;
+    .header-inner {
+      max-width: 1150px;
+      margin: 0 auto;
     }
 
     .brand {
-      color: #c5df9c;
-      font-size: 14px;
+      color: var(--navy);
+      font-size: 19px;
+      line-height: 1.3;
       font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 38px;
+      margin-bottom: 12px;
     }
 
-    .category {
-      color: #c5df9c;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 12px;
-      font-weight: 800;
+    .brand span {
+      color: var(--green-light);
     }
 
-    h1 {
-      font-family: "League Spartan", "Arial", sans-serif;
-      font-size: clamp(36px, 6vw, 57px);
-      line-height: 1.08;
-      letter-spacing: -1.5px;
-      margin: 16px 0;
-      max-width: 800px;
+    .back-link {
+      color: #61764c;
+      font-size: 13px;
+      text-decoration: none;
     }
 
-    .subtitle {
-      font-size: 20px;
-      line-height: 1.5;
-      color: #e3eceb;
-      max-width: 760px;
-      margin: 0 0 26px;
-    }
-
-    .byline {
-      border-top: 1px solid rgba(255,255,255,.25);
-      padding-top: 20px;
-      color: #e1e9e9;
-      font-size: 14px;
+    .back-link:hover {
+      text-decoration: underline;
     }
 
     main {
-      padding: 42px 24px 70px;
+      max-width: 870px;
+      margin: 0 auto;
+      padding: 54px 24px 76px;
+    }
+
+    .category {
+      color: var(--green-light);
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      font-size: 12px;
+      line-height: 1.4;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: clamp(34px, 5vw, 43px);
+      line-height: 1.18;
+      letter-spacing: -.7px;
+      margin: 0 0 24px;
+      max-width: 850px;
+    }
+
+    .byline {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 32px;
+    }
+
+    .title-rule {
+      width: 75px;
+      height: 4px;
+      background: var(--green-light);
+      margin: 0 0 34px;
+    }
+
+    p {
+      margin: 0 0 20px;
+      text-align: justify;
+      text-justify: inter-word;
     }
 
     .intro {
-      font-size: 19px;
-      color: var(--navy);
+      color: var(--text);
+      font-size: 16px;
       line-height: 1.75;
-      border-left: 4px solid var(--green);
-      padding: 8px 0 8px 24px;
-      margin-bottom: 36px;
+      border: 0;
+      padding: 0;
+      margin-bottom: 20px;
     }
 
     .article-image {
@@ -111,7 +140,7 @@
       display: block;
       width: 100%;
       height: auto;
-      border-radius: 12px;
+      border-radius: 8px;
     }
 
     .article-image figcaption {
@@ -123,39 +152,43 @@
 
     h2 {
       color: var(--navy);
-      font-family: "League Spartan", "Arial", sans-serif;
-      font-size: 29px;
-      line-height: 1.2;
-      margin: 54px 0 20px;
-      padding-bottom: 12px;
-      border-bottom: 2px solid var(--line);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: 27px;
+      line-height: 1.25;
+      margin: 48px 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
     }
 
     h3 {
       color: var(--green);
-      font-size: 20px;
-      line-height: 1.35;
-      margin: 30px 0 10px;
+      font-size: 19px;
+      line-height: 1.4;
+      margin: 30px 0 12px;
     }
 
-    p { margin: 0 0 19px; }
-
-    strong { color: var(--navy); }
+    strong {
+      color: var(--navy);
+    }
 
     .highlight {
-      background: var(--soft);
-      border-left: 4px solid var(--green);
+      background: #eef2eb;
+      border-left: 4px solid var(--green-light);
       padding: 22px 25px;
-      margin: 28px 0;
-      border-radius: 0 8px 8px 0;
+      margin: 30px 0;
+      border-radius: 0 6px 6px 0;
       color: var(--navy);
-      font-size: 18px;
+      font-size: 17px;
+    }
+
+    .highlight p {
+      margin-bottom: 0;
     }
 
     .sources {
-      background: var(--soft);
-      border-radius: 12px;
-      padding: 25px;
+      background: #f0f2ef;
+      border-radius: 8px;
+      padding: 24px 26px;
       margin-top: 44px;
     }
 
@@ -173,23 +206,27 @@
 
     a {
       color: var(--blue);
-      text-decoration: none;
     }
 
-    a:hover { text-decoration: underline; }
+    a:hover {
+      text-decoration: underline;
+    }
 
     .disclaimer {
       color: var(--muted);
       font-size: 13px;
       margin-top: 22px;
       font-style: italic;
+      text-align: left;
     }
 
     .article-footer {
+      background: var(--white);
       border-top: 1px solid var(--line);
-      padding: 28px 24px 45px;
+      padding: 25px 24px 36px;
       color: var(--muted);
       font-size: 13px;
+      text-align: center;
     }
 
     .article-footer strong {
@@ -197,35 +234,61 @@
     }
 
     @media (max-width: 600px) {
-      body { font-size: 16px; }
-      .article-header { padding: 42px 21px; }
-      main { padding: 30px 21px 50px; }
-      h2 { font-size: 25px; }
-      .subtitle { font-size: 18px; }
+      body {
+        font-size: 15px;
+      }
+
+      .site-header {
+        padding: 18px 20px;
+      }
+
+      main {
+        padding: 38px 21px 52px;
+      }
+
+      h1 {
+        font-size: 33px;
+      }
+
+      h2 {
+        font-size: 24px;
+      }
+
+      .highlight {
+        padding: 18px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-<header class="article-header">
+<header class="site-header">
   <div class="header-inner">
-    <div class="brand">DP Consultoría Territorial</div>
-    <div class="category">Análisis · Planeación y desarrollo territorial</div>
-    <h1>Colombia 2026–2030: "La patria milagro"</h1>
-    <p class="subtitle">
-      Entre la visión de país y la capacidad de transformar los territorios:
-      una lectura crítica de las apuestas estratégicas, los desafíos de ejecución
-      y la necesidad de avanzar hacia una descentralización efectiva.
-    </p>
-    <div class="byline">
-      Por <strong>Diego Pinilla Murcia</strong> · Consultoría Territorial
-      <br>29 de noviembre de 2026
+    <div class="brand">
+      DP <span>CONSULTORÍA TERRITORIAL</span>
     </div>
+
+    <a class="back-link" href="index.html">
+      ← Volver al inicio
+    </a>
   </div>
 </header>
 
 <main>
+
+  <div class="category">
+    Análisis y reflexión · Planeación y desarrollo territorial
+  </div>
+
+  <h1>Colombia 2026–2030: "La patria milagro"</h1>
+
+  <div class="byline">
+    Por Diego Alonso Pinilla Murcia · 29 de noviembre de 2026
+  </div>
+
+  <div class="title-rule"></div>
+
   <p class="intro">
     Un Plan Nacional de Desarrollo no debería evaluarse únicamente por la
     amplitud de sus propósitos, la cantidad de programas que anuncia o la
@@ -689,12 +752,14 @@
   </p>
 
   <div class="highlight">
-    <strong>El desarrollo no ocurre porque un territorio aparezca en un mapa,
-    porque una inversión sea anunciada o porque una meta se incorpore a un
-    documento. Ocurre cuando las personas acceden a mejores servicios, los
-    municipios pueden resolver sus problemas, las empresas generan valor
-    y empleo, las comunidades participan en las decisiones y las instituciones
-    responden por sus resultados.</strong>
+    <strong>
+      El desarrollo no ocurre porque un territorio aparezca en un mapa,
+      porque una inversión sea anunciada o porque una meta se incorpore a un
+      documento. Ocurre cuando las personas acceden a mejores servicios, los
+      municipios pueden resolver sus problemas, las empresas generan valor
+      y empleo, las comunidades participan en las decisiones y las instituciones
+      responden por sus resultados.
+    </strong>
   </div>
 
   <p>
@@ -704,41 +769,63 @@
   </p>
 
   <section class="sources">
+
     <h2>Fuentes de referencia</h2>
+
     <ol>
       <li>
         Gobierno de Colombia. (9 de noviembre de 2026).
         <em>Bases del Plan Nacional de Desarrollo 2026–2030:
         Colombia, la patria milagro.</em> Borrador.
       </li>
+
       <li>
         OCDE. (20 de noviembre de 2026).
         <em>Estudios Económicos de la OCDE: Colombia 2026.</em>
-        <a href="https://www.oecd.org/es/publications/estudios-economicos-de-la-ocde-colombia-2026_5562cb92-es.html" target="_blank" rel="noopener noreferrer">Consultar publicación</a>.
+        <a href="https://www.oecd.org/es/publications/estudios-economicos-de-la-ocde-colombia-2026_5562cb92-es.html"
+           target="_blank"
+           rel="noopener noreferrer">
+          Consultar publicación
+        </a>.
       </li>
+
       <li>
         Banco Mundial. (octubre de 2026).
         <em>Macro Poverty Outlook for Colombia: Annual Meetings 2026 Datasheet.</em>
-        <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099019010212611485" target="_blank" rel="noopener noreferrer">Consultar documento</a>.
+        <a href="https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099019010212611485"
+           target="_blank"
+           rel="noopener noreferrer">
+          Consultar documento
+        </a>.
       </li>
+
       <li>
         Constitución Política de Colombia, artículos 1, 287 y 288.
-        <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125" target="_blank" rel="noopener noreferrer">Consultar texto constitucional</a>.
+        <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125"
+           target="_blank"
+           rel="noopener noreferrer">
+          Consultar texto constitucional
+        </a>.
       </li>
     </ol>
+
     <p class="disclaimer">
       Este artículo constituye un análisis independiente de política pública
       sobre un documento en condición de borrador. Sus observaciones distinguen
       las propuestas contenidas en las Bases de las valoraciones técnicas
       y los riesgos de implementación identificados.
     </p>
+
   </section>
+
 </main>
 
 <footer class="article-footer">
   <strong>DP CONSULTORÍA TERRITORIAL</strong>
-  <br>Diego Pinilla Murcia · Planeación · Gobierno · Desarrollo territorial
+  <br>
+  Prospectiva · Democracia · Fortalecimiento institucional
 </footer>
 
 </body>
 </html>
+
