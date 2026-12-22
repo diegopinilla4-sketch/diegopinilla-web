@@ -1,48 +1,177 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Documento 3 | GTD-P</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Planeación sin futuro: por qué los municipios gobiernan mirando por el retrovisor. Una reflexión sobre prospectiva y gestión pública territorial.">
+
+<title>Planeación sin futuro | Diego Alonso Pinilla Murcia</title>
 
 <style>
+:root {
+  --navy: #12334a;
+  --blue: #2a77bd;
+  --green: #22935f;
+  --green-light: #78964b;
+  --text: #343b40;
+  --muted: #747b80;
+  --line: #e5e7e8;
+  --background: #f7f7f7;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
   margin: 0;
-  background: #ffffff;
-  color: #1f2933;
-  line-height: 1.7;
+  background: var(--background);
+  color: var(--text);
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+  line-height: 1.72;
 }
 
 header {
-  background: #0f2a44;
-  color: white;
-  padding: 40px 10%;
+  background: var(--white);
+  border-top: 5px solid var(--green);
+  border-bottom: 1px solid var(--line);
+  padding: 22px 8%;
+}
+
+.header-content {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  color: var(--navy);
+  font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.back-link {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: var(--navy);
 }
 
 main {
-  padding: 60px 10%;
-  max-width: 900px;
+  max-width: 870px;
+  margin: 0 auto;
+  padding: 65px 30px 75px;
+}
+
+.category {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 18px;
 }
 
 h1 {
-  font-size: 28px;
-  margin-bottom: 10px;
+  color: var(--navy);
+  font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+  font-size: 39px;
+  line-height: 1.18;
+  margin: 0 0 18px;
+  font-weight: 800;
 }
 
-h2 {
+.byline {
+  color: var(--muted);
   font-size: 14px;
-  font-weight: normal;
-  color: #d1d5db;
-  margin-top: 0;
+  margin-bottom: 27px;
+}
+
+.green-rule {
+  width: 65px;
+  height: 4px;
+  background: var(--green);
+  margin-bottom: 35px;
+}
+
+article p {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+  margin: 0 0 23px;
+}
+
+.closing {
+  background: #eef4ef;
+  border-left: 4px solid var(--green);
+  padding: 22px 25px;
+  margin-top: 34px;
+}
+
+.closing p {
+  margin: 0;
+  color: var(--navy);
+  font-weight: 700;
 }
 
 footer {
-  border-top: 1px solid #e5e7eb;
-  padding: 40px 10%;
-  font-size: 14px;
-  color: #6b7280;
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  padding: 30px 8%;
   text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-brand {
+  color: var(--green);
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+  text-transform: uppercase;
+}
+
+.footer-tagline {
+  color: var(--navy);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 18px 6%;
+  }
+
+  .header-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  main {
+    padding: 42px 22px 55px;
+  }
+
+  h1 {
+    font-size: 31px;
+  }
+
+  article p {
+    font-size: 15px;
+    text-align: left;
+  }
 }
 </style>
 </head>
@@ -50,44 +179,61 @@ footer {
 <body>
 
 <header>
-<h2>Serie Pensamiento y Análisis GTD-P | Documento 3</h2>
-<h1>Planeación sin futuro: por qué los municipios gobiernan mirando por el retrovisor</h1>
+  <div class="header-content">
+    <div class="brand">DP Consultoría Territorial</div>
+    <a class="back-link" href="index.html">← Volver al inicio</a>
+  </div>
 </header>
 
 <main>
 
-<p>En el nivel local colombiano la planeación se ha convertido en una práctica paradójica: está en todas partes, pero rara vez define el rumbo real de los territorios. Los municipios planean, producen documentos, llenan matrices, cumplen requisitos normativos y formulan programas técnicamente correctos. Sin embargo, buena parte de esas decisiones siguen ancladas en el pasado. Se gobierna respondiendo a inercias históricas, presiones inmediatas y urgencias acumuladas. Se gobierna, en términos simples, mirando por el retrovisor.</p>
+  <div class="category">Análisis y reflexión · Planeación y prospectiva territorial</div>
 
-<p>La planeación sin futuro no es la ausencia de instrumentos. Colombia es uno de los países más normativamente estructurados en materia de planificación territorial. Planes de desarrollo, planes sectoriales, esquemas de ordenamiento, bancos de proyectos y sistemas de seguimiento forman parte del paisaje administrativo cotidiano. El problema no es la falta de herramientas. El problema es la incapacidad de convertir esas herramientas en visión estratégica.</p>
+  <h1>Planeación sin futuro: por qué los municipios gobiernan mirando por el retrovisor</h1>
 
-<p>Muchos gobiernos locales operan bajo una lógica de corrección permanente del pasado. Se invierte para resolver rezagos históricos, se prioriza para compensar déficits acumulados y se decide para evitar crisis inmediatas. Todo eso es legítimo y, en muchos casos, inevitable. Pero cuando la agenda pública se define exclusivamente por lo pendiente, el futuro desaparece como categoría de decisión.</p>
+  <div class="byline">Por Diego Alonso Pinilla Murcia</div>
 
-<p>En ese contexto, la planeación deja de ser un ejercicio de construcción de horizonte y se convierte en una administración del atraso. El municipio corre, ejecuta, responde, inaugura y reporta, pero rara vez pregunta hacia dónde se dirige como sistema territorial. La acción pública se fragmenta en soluciones puntuales que no necesariamente construyen trayectorias coherentes.</p>
+  <div class="green-rule"></div>
 
-<p>Este fenómeno no obedece a negligencia individual ni a falta de compromiso de los equipos locales. Responde a una cultura administrativa que privilegia la urgencia sobre la estrategia. El corto plazo domina porque es visible, medible y políticamente rentable. El largo plazo exige asumir costos hoy para obtener beneficios mañana, y ese tipo de racionalidad es escasa en entornos políticos presionados por ciclos electorales breves.</p>
+  <article>
 
-<p>La consecuencia más profunda de gobernar mirando por el retrovisor es la pérdida de capacidad prospectiva. Sin lectura de tendencias, sin escenarios y sin análisis estructural, el territorio queda atrapado en una lógica reactiva. La planeación se vuelve defensiva: evitar errores pesa más que construir apuestas. El miedo sustituye al criterio y la innovación se percibe como riesgo innecesario.</p>
+    <p>En el nivel local colombiano la planeación se ha convertido en una práctica paradójica: está en todas partes, pero rara vez define el rumbo real de los territorios. Los municipios planean, producen documentos, llenan matrices, cumplen requisitos normativos y formulan programas técnicamente correctos. Sin embargo, buena parte de esas decisiones siguen ancladas en el pasado. Se gobierna respondiendo a inercias históricas, presiones inmediatas y urgencias acumuladas. Se gobierna, en términos simples, mirando por el retrovisor.</p>
 
-<p>Paradójicamente, esta forma de gobierno no reduce la incertidumbre. La acumula. Las decisiones que evitan conflictos hoy suelen amplificar problemas mañana. Un municipio que no anticipa su crecimiento urbano, su presión ambiental o su transformación productiva termina enfrentando crisis más costosas que cualquier decisión estratégica temprana.</p>
+    <p>La planeación sin futuro no es la ausencia de instrumentos. Colombia es uno de los países más normativamente estructurados en materia de planificación territorial. Planes de desarrollo, planes sectoriales, esquemas de ordenamiento, bancos de proyectos y sistemas de seguimiento forman parte del paisaje administrativo cotidiano. El problema no es la falta de herramientas. El problema es la incapacidad de convertir esas herramientas en visión estratégica.</p>
 
-<p>Pensar la planeación con futuro implica aceptar que el desarrollo territorial es una secuencia de apuestas deliberadas. No se trata de predecir el porvenir, sino de construir capacidad para interpretarlo. La prospectiva no elimina la incertidumbre; la organiza. Permite decidir con conciencia de riesgos, oportunidades y trayectorias posibles.</p>
+    <p>Muchos gobiernos locales operan bajo una lógica de corrección permanente del pasado. Se invierte para resolver rezagos históricos, se prioriza para compensar déficits acumulados y se decide para evitar crisis inmediatas. Todo eso es legítimo y, en muchos casos, inevitable. Pero cuando la agenda pública se define exclusivamente por lo pendiente, el futuro desaparece como categoría de decisión.</p>
 
-<p>Un gobierno local que planea con futuro entiende que cada inversión pública es una señal de dirección. El presupuesto no es solo un instrumento financiero: es un texto político que revela prioridades, modelos de desarrollo y apuestas territoriales. Cuando esa narrativa es incoherente, el municipio avanza sin consolidar identidad estratégica.</p>
+    <p>En ese contexto, la planeación deja de ser un ejercicio de construcción de horizonte y se convierte en una administración del atraso. El municipio corre, ejecuta, responde, inaugura y reporta, pero rara vez pregunta hacia dónde se dirige como sistema territorial. La acción pública se fragmenta en soluciones puntuales que no necesariamente construyen trayectorias coherentes.</p>
 
-<p>Superar la planeación sin futuro no exige documentos más extensos ni metodologías más sofisticadas. Exige una transformación cultural en la forma de entender la gestión pública local. La planeación debe dejar de ser un requisito cuatrienal y convertirse en una práctica permanente de interpretación territorial.</p>
+    <p>Este fenómeno no obedece a negligencia individual ni a falta de compromiso de los equipos locales. Responde a una cultura administrativa que privilegia la urgencia sobre la estrategia. El corto plazo domina porque es visible, medible y políticamente rentable. El largo plazo exige asumir costos hoy para obtener beneficios mañana, y ese tipo de racionalidad es escasa en entornos políticos presionados por ciclos electorales breves.</p>
 
-<p>Esto implica fortalecer capacidades que rara vez ocupan el centro del debate: análisis de datos, lectura prospectiva, evaluación de impacto, memoria institucional y continuidad estratégica. Capacidades silenciosas, poco visibles electoralmente, pero determinantes para la calidad del desarrollo.</p>
+    <p>La consecuencia más profunda de gobernar mirando por el retrovisor es la pérdida de capacidad prospectiva. Sin lectura de tendencias, sin escenarios y sin análisis estructural, el territorio queda atrapado en una lógica reactiva. La planeación se vuelve defensiva: evitar errores pesa más que construir apuestas. El miedo sustituye al criterio y la innovación se percibe como riesgo innecesario.</p>
 
-<p>Gobernar con futuro es, en esencia, un acto de responsabilidad intergeneracional. Significa aceptar que el municipio no pertenece exclusivamente a la administración de turno, sino a una comunidad política que se proyecta más allá de un periodo de gobierno. Cuando esa conciencia existe, la planeación deja de mirar por el retrovisor y empieza a construir carretera.</p>
+    <p>Paradójicamente, esta forma de gobierno no reduce la incertidumbre. La acumula. Las decisiones que evitan conflictos hoy suelen amplificar problemas mañana. Un municipio que no anticipa su crecimiento urbano, su presión ambiental o su transformación productiva termina enfrentando crisis más costosas que cualquier decisión estratégica temprana.</p>
 
-<p>La pregunta clave no es si los municipios planean. La pregunta es si están dispuestos a decidir en función del territorio que quieren habitar dentro de veinte o treinta años. Sin esa conversación, la planeación seguirá siendo un ejercicio administrativo impecable y estratégicamente estéril. Y ningún territorio se transforma administrando el pasado.</p>
+    <p>Pensar la planeación con futuro implica aceptar que el desarrollo territorial es una secuencia de apuestas deliberadas. No se trata de predecir el porvenir, sino de construir capacidad para interpretarlo. La prospectiva no elimina la incertidumbre; la organiza. Permite decidir con conciencia de riesgos, oportunidades y trayectorias posibles.</p>
+
+    <p>Un gobierno local que planea con futuro entiende que cada inversión pública es una señal de dirección. El presupuesto no es solo un instrumento financiero: es un texto político que revela prioridades, modelos de desarrollo y apuestas territoriales. Cuando esa narrativa es incoherente, el municipio avanza sin consolidar identidad estratégica.</p>
+
+    <p>Superar la planeación sin futuro no exige documentos más extensos ni metodologías más sofisticadas. Exige una transformación cultural en la forma de entender la gestión pública local. La planeación debe dejar de ser un requisito cuatrienal y convertirse en una práctica permanente de interpretación territorial.</p>
+
+    <p>Esto implica fortalecer capacidades que rara vez ocupan el centro del debate: análisis de datos, lectura prospectiva, evaluación de impacto, memoria institucional y continuidad estratégica. Capacidades silenciosas, poco visibles electoralmente, pero determinantes para la calidad del desarrollo.</p>
+
+    <p>Gobernar con futuro es, en esencia, un acto de responsabilidad intergeneracional. Significa aceptar que el municipio no pertenece exclusivamente a la administración de turno, sino a una comunidad política que se proyecta más allá de un periodo de gobierno. Cuando esa conciencia existe, la planeación deja de mirar por el retrovisor y empieza a construir carretera.</p>
+
+    <div class="closing">
+      <p>La pregunta clave no es si los municipios planean. La pregunta es si están dispuestos a decidir en función del territorio que quieren habitar dentro de veinte o treinta años. Sin esa conversación, la planeación seguirá siendo un ejercicio administrativo impecable y estratégicamente estéril. Y ningún territorio se transforma administrando el pasado.</p>
+    </div>
+
+  </article>
 
 </main>
 
 <footer>
-Documento institucional | Serie Pensamiento y Análisis GTD-P<br>
-www.diegopinilla.co
+  <div class="footer-brand">DP Consultoría Territorial</div>
+  <div class="footer-tagline">Prospectiva · Democracia · Fortalecimiento institucional</div>
 </footer>
 
 </body>
 </html>
+
