@@ -1,144 +1,407 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>Más allá del presidente | GTD-P</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
+  <meta name="description" content="Una reflexión sobre el hiperpresidencialismo en Colombia, el equilibrio institucional, la autonomía territorial y los desafíos de construir una democracia menos centralista.">
 
-body{
-font-family: Arial, Helvetica, sans-serif;
-margin:0;
-background:#ffffff;
-color:#1f2933;
-line-height:1.7;
-}
+  <meta name="keywords" content="hiperpresidencialismo, democracia colombiana, descentralización, autonomía territorial, gobernanza territorial, Constitución de 1991, democracia local">
 
-header{
-background:#0F2A44;
-color:white;
-padding:40px 10%;
-}
+  <meta name="author" content="Diego Alonso Pinilla Murcia">
 
-main{
-padding:60px 10%;
-max-width:900px;
-}
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Más allá del presidente: el hiperpresidencialismo y la deuda territorial de la democracia colombiana">
+  <meta property="og:description" content="Una reflexión sobre el poder presidencial, el equilibrio institucional y la construcción de democracia desde los territorios.">
 
-h1{
-font-size:30px;
-margin-bottom:10px;
-}
+  <title>Más allá del presidente: el hiperpresidencialismo y la deuda territorial de la democracia colombiana | Diego Pinilla</title>
 
-h2{
-font-size:14px;
-font-weight:normal;
-color:#d1d5db;
-margin-top:0;
-}
+  <style>
+    :root {
+      --navy: #12334a;
+      --blue: #2a77bd;
+      --green: #22935f;
+      --green-light: #78964b;
+      --text: #343b40;
+      --muted: #747b80;
+      --line: #e5e7e8;
+      --background: #f7f7f7;
+      --white: #ffffff;
+    }
 
-h3{
-font-size:20px;
-color:#0F2A44;
-margin-top:40px;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-p{
-margin-bottom:20px;
-}
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+      line-height: 1.72;
+      font-size: 16px;
+    }
 
-footer{
-border-top:1px solid #e5e7eb;
-padding:40px 10%;
-font-size:14px;
-color:#6b7280;
-text-align:center;
-}
+    .site-header {
+      background: var(--white);
+      border-top: 5px solid #f1f1f1;
+      border-bottom: 1px solid #e7e7e7;
+      padding: 22px 24px 20px;
+    }
 
-</style>
+    .header-inner {
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 19px;
+      line-height: 1.3;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .brand span {
+      color: var(--green-light);
+    }
+
+    .back-link {
+      color: #61764c;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 870px;
+      margin: 0 auto;
+      padding: 54px 24px 76px;
+    }
+
+    .category {
+      color: var(--green-light);
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      font-size: 12px;
+      line-height: 1.4;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: clamp(34px, 5vw, 43px);
+      line-height: 1.18;
+      letter-spacing: -.7px;
+      margin: 0 0 24px;
+      max-width: 850px;
+    }
+
+    .byline {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 32px;
+    }
+
+    .title-rule {
+      width: 75px;
+      height: 4px;
+      background: var(--green-light);
+      margin: 0 0 34px;
+    }
+
+    p {
+      margin: 0 0 20px;
+      text-align: justify;
+      text-justify: inter-word;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: 27px;
+      line-height: 1.25;
+      margin: 48px 0 20px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    strong {
+      color: var(--navy);
+    }
+
+    .highlight {
+      background: #eef2eb;
+      border-left: 4px solid var(--green-light);
+      padding: 22px 25px;
+      margin: 30px 0;
+      border-radius: 0 6px 6px 0;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    .highlight p {
+      margin-bottom: 0;
+    }
+
+    .article-footer {
+      background: var(--white);
+      border-top: 1px solid var(--line);
+      padding: 25px 24px 36px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .article-footer strong {
+      color: var(--green);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 15px;
+      }
+
+      .site-header {
+        padding: 18px 20px;
+      }
+
+      main {
+        padding: 38px 21px 52px;
+      }
+
+      h1 {
+        font-size: 33px;
+      }
+
+      h2 {
+        font-size: 24px;
+      }
+
+      .highlight {
+        padding: 18px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      DP <span>CONSULTORÍA TERRITORIAL</span>
+    </div>
 
-<h2>Serie Pensamiento y Análisis GTD-P | Documento 9</h2>
-
-<h1>Más allá del presidente: el hiperpresidencialismo y la deuda territorial de la democracia colombiana</h1>
-
+    <a class="back-link" href="index.html">
+      ← Volver al inicio
+    </a>
+  </div>
 </header>
 
 <main>
 
-<h3>La ilusión presidencial en la política colombiana</h3>
+  <div class="category">
+    Análisis y reflexión · Democracia y gobernanza territorial
+  </div>
 
-<p>A lo largo de su historia republicana, Colombia ha desarrollado una fuerte inclinación política y cultural hacia la figura presidencial. Cada ciclo electoral parece confirmar la misma narrativa: el país deposita en el presidente la expectativa casi absoluta de resolver los problemas estructurales del Estado y de la sociedad.</p>
+  <h1>
+    Más allá del presidente: el hiperpresidencialismo y la deuda territorial de la democracia colombiana
+  </h1>
 
-<p>La política nacional se organiza alrededor de esta figura. Las campañas presidenciales concentran la mayor atención mediática, el debate público se polariza en torno a candidatos y el rumbo del país se discute casi exclusivamente desde la perspectiva del poder ejecutivo.</p>
+  <div class="byline">
+    Por Diego Alonso Pinilla Murcia
+  </div>
 
-<p>Sin embargo, esta visión simplificada del poder político contrasta con lo que establece la propia Constitución Política de 1991.</p>
+  <div class="title-rule"></div>
 
-<h3>La Constitución que prometió equilibrio institucional</h3>
+  <h2>La ilusión presidencial en la política colombiana</h2>
 
-<p>La Constitución colombiana no fue concebida como un sistema centrado exclusivamente en el presidente. Por el contrario, su arquitectura institucional se fundamenta en tres pilares claros: la separación de poderes, el equilibrio institucional y la autonomía territorial.</p>
+  <p>
+    A lo largo de su historia republicana, Colombia ha desarrollado una fuerte
+    inclinación política y cultural hacia la figura presidencial. Cada ciclo
+    electoral parece confirmar la misma narrativa: el país deposita en el
+    presidente la expectativa casi absoluta de resolver los problemas
+    estructurales del Estado y de la sociedad.
+  </p>
 
-<p>El Estado colombiano fue diseñado como un sistema en el que el poder se distribuye entre ramas del poder público, ejecutiva, legislativa y judicial, y entre distintos niveles de gobierno, reconociendo la importancia de los departamentos, municipios y territorios en la construcción del desarrollo nacional.</p>
+  <p>
+    La política nacional se organiza alrededor de esta figura. Las campañas
+    presidenciales concentran la mayor atención mediática, el debate público
+    se polariza en torno a candidatos y el rumbo del país se discute casi
+    exclusivamente desde la perspectiva del poder ejecutivo.
+  </p>
 
-<p>No obstante, en la práctica política, esta promesa institucional ha tenido dificultades para consolidarse plenamente.</p>
+  <p>
+    Sin embargo, esta visión simplificada del poder político contrasta con
+    lo que establece la propia Constitución Política de 1991.
+  </p>
 
-<h3>El hiperpresidencialismo como cultura política</h3>
+  <h2>La Constitución que prometió equilibrio institucional</h2>
 
-<p>Más allá de las normas constitucionales, Colombia ha desarrollado una cultura política marcada por el hiperpresidencialismo. Este fenómeno no se limita a la concentración formal de poder en el ejecutivo, sino a la tendencia a subordinar o cooptar otras instituciones en nombre de la gobernabilidad.</p>
+  <p>
+    La Constitución colombiana no fue concebida como un sistema centrado
+    exclusivamente en el presidente. Por el contrario, su arquitectura
+    institucional se fundamenta en tres pilares claros: la separación de
+    poderes, el equilibrio institucional y la autonomía territorial.
+  </p>
 
-<p>Gobiernos de distintas orientaciones ideológicas, tanto de derecha como de izquierda, han recurrido a estrategias similares: construir mayorías legislativas mediante alianzas transaccionales, presionar institucionalmente otros poderes o centralizar decisiones estratégicas en el nivel nacional.</p>
+  <p>
+    El Estado colombiano fue diseñado como un sistema en el que el poder
+    se distribuye entre ramas del poder público, ejecutiva, legislativa
+    y judicial, y entre distintos niveles de gobierno, reconociendo la
+    importancia de los departamentos, municipios y territorios en la
+    construcción del desarrollo nacional.
+  </p>
 
-<p>El resultado es una dinámica política donde el equilibrio entre poderes se debilita y la gobernabilidad se construye muchas veces a partir de acuerdos pragmáticos que no siempre fortalecen la institucionalidad.</p>
+  <p>
+    No obstante, en la práctica política, esta promesa institucional ha
+    tenido dificultades para consolidarse plenamente.
+  </p>
 
-<h3>El territorio que reclama mayor autonomía</h3>
+  <h2>El hiperpresidencialismo como cultura política</h2>
 
-<p>Mientras el debate político se concentra en Bogotá y en la figura presidencial, en los territorios del país se consolida otra discusión: la necesidad de mayor autonomía, mayor descentralización y mayor capacidad de decisión local.</p>
+  <p>
+    Más allá de las normas constitucionales, Colombia ha desarrollado una
+    cultura política marcada por el hiperpresidencialismo. Este fenómeno
+    no se limita a la concentración formal de poder en el ejecutivo, sino
+    a la tendencia a subordinar o cooptar otras instituciones en nombre
+    de la gobernabilidad.
+  </p>
 
-<p>Departamentos, municipios y regiones enfrentan realidades profundamente distintas. Sus necesidades de desarrollo, infraestructura, oportunidades económicas y bienestar social no siempre pueden resolverse desde una visión centralizada del Estado.</p>
+  <p>
+    Gobiernos de distintas orientaciones ideológicas, tanto de derecha
+    como de izquierda, han recurrido a estrategias similares: construir
+    mayorías legislativas mediante alianzas transaccionales, presionar
+    institucionalmente otros poderes o centralizar decisiones estratégicas
+    en el nivel nacional.
+  </p>
 
-<p>Las comunidades, los gobiernos locales y múltiples actores territoriales vienen planteando, desde hace décadas, la necesidad de fortalecer la capacidad de decisión regional. Esta aspiración no es nueva. Intelectuales como Orlando Fals Borda insistieron durante años en la importancia de construir un país más equilibrado territorialmente, donde las regiones tuvieran un papel más activo en la definición de su propio desarrollo.</p>
+  <p>
+    El resultado es una dinámica política donde el equilibrio entre poderes
+    se debilita y la gobernabilidad se construye muchas veces a partir
+    de acuerdos pragmáticos que no siempre fortalecen la institucionalidad.
+  </p>
 
-<p>La descentralización no es únicamente un asunto administrativo. Es, ante todo, una condición para construir una democracia más cercana a los ciudadanos.</p>
+  <h2>El territorio que reclama mayor autonomía</h2>
 
-<h3>Construir democracia desde el territorio</h3>
+  <p>
+    Mientras el debate político se concentra en Bogotá y en la figura
+    presidencial, en los territorios del país se consolida otra discusión:
+    la necesidad de mayor autonomía, mayor descentralización y mayor
+    capacidad de decisión local.
+  </p>
 
-<p>Tal vez uno de los desafíos más importantes de la democracia colombiana consiste en equilibrar la mirada nacional con una visión territorial del desarrollo.</p>
+  <p>
+    Departamentos, municipios y regiones enfrentan realidades profundamente
+    distintas. Sus necesidades de desarrollo, infraestructura, oportunidades
+    económicas y bienestar social no siempre pueden resolverse desde una
+    visión centralizada del Estado.
+  </p>
 
-<p>Las discusiones políticas suelen centrarse en quién ocupará la presidencia, como si el futuro del país dependiera exclusivamente de esa decisión. Pero la vida pública también se construye desde espacios más próximos, los municipios, las comunidades, las organizaciones sociales, los gobiernos locales y las redes de liderazgo territorial.</p>
+  <p>
+    Las comunidades, los gobiernos locales y múltiples actores territoriales
+    vienen planteando, desde hace décadas, la necesidad de fortalecer la
+    capacidad de decisión regional. Esta aspiración no es nueva. Intelectuales
+    como Orlando Fals Borda insistieron durante años en la importancia de
+    construir un país más equilibrado territorialmente, donde las regiones
+    tuvieran un papel más activo en la definición de su propio desarrollo.
+  </p>
 
-<p>En estos espacios se toman decisiones que afectan directamente la calidad de vida de las personas, el ordenamiento del territorio, la inversión pública local, la educación, la gestión ambiental y el desarrollo económico regional.</p>
+  <p>
+    La descentralización no es únicamente un asunto administrativo. Es,
+    ante todo, una condición para construir una democracia más cercana
+    a los ciudadanos.
+  </p>
 
-<h3>Una invitación a pensar el país desde lo local</h3>
+  <h2>Construir democracia desde el territorio</h2>
 
-<p>Tal vez ha llegado el momento de equilibrar nuestra cultura política. Sin desconocer la importancia de la presidencia, el país también necesita fortalecer su capacidad de construir desarrollo desde los territorios.</p>
+  <p>
+    Tal vez uno de los desafíos más importantes de la democracia colombiana
+    consiste en equilibrar la mirada nacional con una visión territorial
+    del desarrollo.
+  </p>
 
-<p>Esto implica ampliar la conversación pública, involucrar a más sectores sociales y promover una participación activa de las nuevas generaciones en la construcción de visiones de desarrollo regional.</p>
+  <p>
+    Las discusiones políticas suelen centrarse en quién ocupará la presidencia,
+    como si el futuro del país dependiera exclusivamente de esa decisión.
+    Pero la vida pública también se construye desde espacios más próximos,
+    los municipios, las comunidades, las organizaciones sociales, los
+    gobiernos locales y las redes de liderazgo territorial.
+  </p>
 
-<p>Particularmente los jóvenes tienen hoy una oportunidad histórica de involucrarse en la transformación de sus territorios, desde la participación comunitaria, el liderazgo social, la innovación pública y la construcción colectiva de proyectos de futuro.</p>
+  <p>
+    En estos espacios se toman decisiones que afectan directamente la calidad
+    de vida de las personas, el ordenamiento del territorio, la inversión
+    pública local, la educación, la gestión ambiental y el desarrollo
+    económico regional.
+  </p>
 
-<p>Trabajar desde lo cercano, desde las comunidades, los vecinos y las instituciones locales, puede ser una forma más concreta de fortalecer la democracia que esperar que las soluciones lleguen exclusivamente desde el nivel central.</p>
+  <h2>Una invitación a pensar el país desde lo local</h2>
 
-<h3>Una democracia menos centralista</h3>
+  <p>
+    Tal vez ha llegado el momento de equilibrar nuestra cultura política.
+    Sin desconocer la importancia de la presidencia, el país también necesita
+    fortalecer su capacidad de construir desarrollo desde los territorios.
+  </p>
 
-<p>Colombia necesita avanzar hacia una democracia que reconozca de manera más efectiva la diversidad y el potencial de sus territorios.</p>
+  <p>
+    Esto implica ampliar la conversación pública, involucrar a más sectores
+    sociales y promover una participación activa de las nuevas generaciones
+    en la construcción de visiones de desarrollo regional.
+  </p>
 
-<p>Fortalecer la autonomía local, promover una descentralización más efectiva y construir capacidades institucionales en las regiones no significa debilitar el Estado. Por el contrario, significa hacerlo más equilibrado, más cercano y más legítimo.</p>
+  <p>
+    Particularmente los jóvenes tienen hoy una oportunidad histórica de
+    involucrarse en la transformación de sus territorios, desde la participación
+    comunitaria, el liderazgo social, la innovación pública y la construcción
+    colectiva de proyectos de futuro.
+  </p>
 
-<p>La historia política del país ha estado marcada por el protagonismo presidencial. Pero el futuro democrático de Colombia probablemente dependerá cada vez más de la capacidad de sus territorios para organizarse, participar y construir colectivamente su propio desarrollo.</p>
+  <p>
+    Trabajar desde lo cercano, desde las comunidades, los vecinos y las
+    instituciones locales, puede ser una forma más concreta de fortalecer
+    la democracia que esperar que las soluciones lleguen exclusivamente
+    desde el nivel central.
+  </p>
+
+  <h2>Una democracia menos centralista</h2>
+
+  <p>
+    Colombia necesita avanzar hacia una democracia que reconozca de manera
+    más efectiva la diversidad y el potencial de sus territorios.
+  </p>
+
+  <p>
+    Fortalecer la autonomía local, promover una descentralización más efectiva
+    y construir capacidades institucionales en las regiones no significa
+    debilitar el Estado. Por el contrario, significa hacerlo más equilibrado,
+    más cercano y más legítimo.
+  </p>
+
+  <div class="highlight">
+    <p>
+      La historia política del país ha estado marcada por el protagonismo
+      presidencial. Pero el futuro democrático de Colombia probablemente
+      dependerá cada vez más de la capacidad de sus territorios para
+      organizarse, participar y construir colectivamente su propio desarrollo.
+    </p>
+  </div>
 
 </main>
 
-<footer>
-
-Documento institucional | Serie Pensamiento y Análisis GTD-P<br>
-www.diegopinilla.co
-
+<footer class="article-footer">
+  <strong>DP CONSULTORÍA TERRITORIAL</strong>
+  <br>
+  Prospectiva · Democracia · Fortalecimiento institucional
 </footer>
 
 </body>
 </html>
+
