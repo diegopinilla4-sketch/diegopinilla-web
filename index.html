@@ -1,219 +1,1160 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Diego Pinilla Murcia | Gobernanza Territorial y Prospectiva</title>
-  <meta name="description" content="Gobernanza territorial, democracia y decisiones públicas con visión de futuro. Marco GTD-P." />
+
+  <meta name="description" content="Diego Pinilla Murcia. Consultoría en gobernanza territorial, prospectiva, democracia, planeación estratégica y fortalecimiento institucional. Marco GTD-P.">
+
+  <meta name="author" content="Diego Pinilla Murcia">
+
   <style>
-    body { font-family: 'Inter', Arial, sans-serif; margin: 0; color: #1f2933; background: #ffffff; line-height: 1.6; }
-    header { padding: 80px 10%; background: #0f2a44; color: #ffffff; }
-    header h1 { font-size: 2.6rem; margin-bottom: 10px; }
-    header p { font-size: 1.2rem; max-width: 720px; }
-    nav { background: #ffffff; padding: 15px 10%; border-bottom: 1px solid #e5e7eb; position: sticky; top: 0; }
-    nav a { margin-right: 20px; text-decoration: none; color: #0f2a44; font-weight: 500; }
-    section { padding: 70px 10%; max-width: 1100px; }
-    h2 { color: #0f2a44; font-size: 2rem; margin-bottom: 20px; }
-    h3 { color: #1f2933; margin-top: 30px; }
-    .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; }
-    .pillar { border: 1px solid #e5e7eb; padding: 20px; border-radius: 8px; }
-    footer { background: #0f2a44; color: #ffffff; padding: 40px 10%; }
-    footer a { color: #a8d5ba; text-decoration: none; }
+    :root {
+      --navy: #12334a;
+      --navy-dark: #102c43;
+      --blue: #2a77bd;
+      --green: #22935f;
+      --green-light: #85aa40;
+      --text: #343b40;
+      --muted: #747b80;
+      --line: #e5e7e8;
+      --background: #f7f8f7;
+      --white: #ffffff;
+      --soft-green: #eef4ef;
+    }
+
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--navy);
+    }
+
+    /* ENCABEZADO */
+
+    .top-header {
+      background: var(--white);
+      border-top: 5px solid var(--green);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 7%;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo-container {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--white);
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .logo-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-name {
+      color: var(--navy);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: 25px;
+      font-weight: 850;
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    .brand-name span {
+      color: var(--green-light);
+    }
+
+    .brand-subtitle {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+
+    /* NAVEGACIÓN */
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 3px 10px rgba(18, 51, 74, 0.035);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 7%;
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      min-height: 54px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    nav a {
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      padding: 16px 0;
+      border-bottom: 3px solid transparent;
+      transition: 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--green);
+      border-bottom-color: var(--green);
+    }
+
+    /* PORTADA PRINCIPAL */
+
+    .hero {
+      background: var(--navy-dark);
+      color: var(--white);
+      padding: 105px 7% 110px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 380px;
+      height: 380px;
+      right: -130px;
+      bottom: -220px;
+      border: 1px solid rgba(133, 170, 64, 0.25);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 35px rgba(133, 170, 64, 0.035),
+        0 0 0 75px rgba(133, 170, 64, 0.025);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1070px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-label {
+      color: #a8c875;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: clamp(38px, 5vw, 57px);
+      line-height: 1.17;
+      letter-spacing: -1.2px;
+      max-width: 950px;
+      margin: 0 0 25px;
+      color: var(--white);
+    }
+
+    .hero p {
+      color: #e0e8ed;
+      font-size: 19px;
+      line-height: 1.7;
+      max-width: 790px;
+      margin: 0;
+    }
+
+    .hero-line {
+      width: 75px;
+      height: 4px;
+      background: var(--green-light);
+      margin-top: 35px;
+    }
+
+    /* ESTRUCTURA GENERAL */
+
+    section {
+      padding: 75px 7%;
+      scroll-margin-top: 75px;
+    }
+
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: 34px;
+      line-height: 1.2;
+      margin: 0 0 22px;
+    }
+
+    h3 {
+      color: var(--navy);
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: 21px;
+      line-height: 1.35;
+      margin: 0 0 13px;
+    }
+
+    section p {
+      margin: 0 0 18px;
+    }
+
+    .section-intro {
+      max-width: 850px;
+      font-size: 17px;
+      color: #515c63;
+      margin-bottom: 35px;
+    }
+
+    /* PROBLEMA QUE ABORDO */
+
+    .problem-section {
+      background: var(--background);
+    }
+
+    .problem-content {
+      border-left: 4px solid var(--green);
+      padding: 8px 0 8px 25px;
+      max-width: 920px;
+    }
+
+    .problem-content p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* PERFIL */
+
+    .profile-section {
+      background: var(--white);
+    }
+
+    .profile-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 50px;
+      align-items: start;
+    }
+
+    .profile-photo {
+      width: 100%;
+      max-width: 260px;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 5px;
+      border-bottom: 5px solid var(--green);
+    }
+
+    .profile-description {
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .profile-highlight {
+      background: var(--soft-green);
+      border-left: 4px solid var(--green);
+      padding: 18px 22px;
+      margin-top: 24px;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* MARCO GTD-P */
+
+    .gtd-section {
+      background: var(--background);
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 35px;
+    }
+
+    .pillar {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--green);
+      padding: 25px 23px;
+      border-radius: 5px;
+      transition: 0.2s ease;
+    }
+
+    .pillar:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 22px rgba(18, 51, 74, 0.07);
+    }
+
+    .pillar-number {
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .pillar strong {
+      display: block;
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 9px;
+    }
+
+    .pillar p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    /* PENSAMIENTO Y ANÁLISIS */
+
+    .thinking-section {
+      background: var(--white);
+    }
+
+    .articles-list {
+      list-style: none;
+      padding: 0;
+      margin: 30px 0 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .articles-list li {
+      padding: 17px 8px;
+      border-bottom: 1px solid var(--line);
+      transition: 0.2s ease;
+    }
+
+    .articles-list li:hover {
+      padding-left: 15px;
+      background: #fafcfb;
+    }
+
+    .articles-list a {
+      color: var(--navy);
+      font-weight: 650;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .articles-list a:hover {
+      color: var(--green);
+    }
+
+    .article-arrow {
+      color: var(--green);
+      margin-right: 10px;
+      font-weight: 800;
+    }
+
+    /* TRABAJO TERRITORIAL */
+
+    .territory-section {
+      background: var(--background);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .project-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 27px;
+      border-left: 4px solid var(--green);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-category {
+      color: var(--green);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .project-card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: #56616a;
+      font-size: 15px;
+      line-height: 1.75;
+      margin: 0;
+    }
+
+    .territory-note {
+      margin-top: 30px;
+      background: var(--navy);
+      color: var(--white);
+      padding: 27px 30px;
+      border-radius: 5px;
+    }
+
+    .territory-note p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.75;
+      color: #e7eef1;
+    }
+
+    /* ACOMPAÑAMIENTO */
+
+    .support-section {
+      background: var(--white);
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .support-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      padding: 18px 20px;
+      background: var(--background);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .support-mark {
+      color: var(--green);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    /* CONTACTO */
+
+    .contact-section {
+      background: var(--background);
+    }
+
+    .contact-panel {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 5px;
+      padding: 38px;
+      margin-top: 25px;
+    }
+
+    .contact-panel h2 {
+      color: var(--white);
+    }
+
+    .contact-panel p {
+      color: #e0e8ed;
+      max-width: 750px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px 35px;
+      margin-top: 25px;
+    }
+
+    .contact-links a {
+      color: #b8d98a;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    /* PIE DE PÁGINA */
+
+    footer {
+      background: #0c263a;
+      color: #dce5e9;
+      padding: 35px 7%;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .footer-brand {
+      color: #a8c875;
+      font-family: "League Spartan", "Segoe UI", Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      margin-bottom: 8px;
+    }
+
+    .footer-tagline {
+      color: #dce5e9;
+      margin-bottom: 15px;
+    }
+
+    footer p {
+      margin: 0;
+      color: #aebdc5;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 800px) {
+      .pillars {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .profile-layout {
+        grid-template-columns: 210px 1fr;
+        gap: 30px;
+      }
+
+      .nav-inner {
+        gap: 22px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .top-header {
+        padding: 16px 6%;
+      }
+
+      .logo-container {
+        width: 43px;
+        height: 43px;
+      }
+
+      .brand-name {
+        font-size: 20px;
+      }
+
+      .brand-subtitle {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .nav-inner {
+        padding: 0 6%;
+        gap: 20px;
+      }
+
+      nav a {
+        font-size: 13px;
+      }
+
+      .hero {
+        padding: 75px 7% 80px;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+
+      h2 {
+        font-size: 29px;
+      }
+
+      .profile-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .profile-photo {
+        max-width: 210px;
+      }
+
+      .pillars,
+      .projects-grid,
+      .support-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project-card {
+        padding: 23px;
+      }
+
+      .contact-panel {
+        padding: 27px 22px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  
-<header style="display:flex; align-items:center; gap:12px; padding:20px;">
-  <img src="logo-dp.png" alt="DP Logo" style="height:30px;">
-  <h1>Diego Pinilla Murcia</h1>
+
+<!-- ENCABEZADO -->
+
+<header class="top-header">
+  <div class="header-inner">
+
+    <div class="logo-container">
+      <img src="logo-dp.png" alt="Símbolo DP Consultoría Territorial">
+    </div>
+
+    <div>
+      <div class="brand-name">
+        DP <span>CONSULTORÍA TERRITORIAL</span>
+      </div>
+      <div class="brand-subtitle">
+        Diego Pinilla Murcia
+      </div>
+    </div>
+
+  </div>
 </header>
+
+<!-- MENÚ -->
 
 <nav>
-  <a href="#inicio">Inicio</a>
-  <a href="#perfil">Perfil</a>
-  <a href="#gtdp">Marco GTD-P</a>
-  <a href="#pensamiento">Pensamiento</a>
-  <a href="#portafolio">Trabajo Territorial</a>
-  <a href="#acompanamiento">Acompañamiento</a>
-  <a href="#contacto">Contacto</a>
+  <div class="nav-inner">
+    <a href="#inicio">Inicio</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#gtdp">Marco GTD-P</a>
+    <a href="#pensamiento">Pensamiento</a>
+    <a href="#portafolio">Trabajo territorial</a>
+    <a href="#acompanamiento">Acompañamiento</a>
+    <a href="#contacto">Contacto</a>
+  </div>
 </nav>
 
-<header id="inicio">
-  <h1>Gobernanza territorial y decisiones públicas con visión de futuro</h1>
-  <p>Acompaño a territorios e instituciones a tomar decisiones estratégicas informadas, legítimas y sostenibles, integrando prospectiva, democracia y criterio técnico.</p>
+<!-- PORTADA -->
+
+<header class="hero" id="inicio">
+  <div class="hero-inner">
+
+    <div class="hero-label">
+      Prospectiva · Democracia · Fortalecimiento institucional
+    </div>
+
+    <h1>
+      Gobernanza territorial y decisiones públicas con visión de futuro
+    </h1>
+
+    <p>
+      Acompaño a territorios e instituciones a tomar decisiones estratégicas
+      informadas, legítimas y sostenibles, integrando prospectiva, democracia
+      y criterio técnico.
+    </p>
+
+    <div class="hero-line"></div>
+
+  </div>
 </header>
 
-<section>
-  <h2>El problema que abordo</h2>
-  <p>Muchos territorios no fallan por falta de recursos, sino por decisiones reactivas, improvisadas y sin horizonte. Mi trabajo se centra en ordenar la toma de decisiones públicas para fortalecer la gobernanza, la democracia y el desarrollo territorial.</p>
-</section>
+<!-- PROBLEMA QUE ABORDO -->
 
-<section id="perfil" style="display: flex; gap: 40px; align-items: flex-start;">
-  
-  <div style="flex: 1;">
-    <img 
-      src="diego-pinilla.jpg" 
-      alt="Diego Pinilla Murcia" 
-      style="max-width: 260px; border-radius: 8px;"
-    />
-  </div>
+<section class="problem-section">
+  <div class="section-inner">
 
-  <div style="flex: 2;">
-    <h2>Perfil</h2>
-    <p>
-      <strong>Diego Pinilla Murcia</strong><br />
-      Ingeniero civil, especialista en planificación del desarrollo regional y
-      magíster en gobierno y relaciones internacionales.
-    </p>
-    <p>
-      Con trayectoria que combina experiencia en el sector público, análisis territorial
-      y acompañamiento institucional. Trabajo desde una posición independiente,
-      con rigor técnico, ética pública y visión de largo plazo.
-    </p>
-  </div>
+    <div class="section-label">Propósito profesional</div>
 
-</section>
+    <h2>El problema que abordo</h2>
 
-<section id="gtdp">
-  <h2>Marco GTD-P</h2>
-  <p>El marco <strong>Gobernanza Territorial Democrática y Prospectiva (GTD-P)</strong> es una herramienta para ordenar decisiones públicas complejas en contextos reales, superando la improvisación y el corto plazo.</p>
-  <div class="pillars">
-    <div class="pillar"><strong>Decisión pública profesional</strong><br />Criterio técnico, evidencia y estándares claros.</div>
-    <div class="pillar"><strong>Gobernanza multinivel</strong><br />Articulación real entre niveles e instituciones.</div>
-    <div class="pillar"><strong>Prospectiva territorial</strong><br />Visión de largo plazo aplicada a decisiones presentes.</div>
-    <div class="pillar"><strong>Democracia funcional</strong><br />Participación que incide, no ritual.</div>
-    <div class="pillar"><strong>Ética y confianza</strong><br />Coherencia, transparencia y legitimidad.</div>
-  </div>
-</section>
+    <div class="problem-content">
+      <p>
+        Muchos territorios enfrentan dificultades para convertir sus recursos,
+        capacidades e instrumentos de planificación en decisiones coherentes
+        y resultados sostenibles. Las respuestas reactivas, la fragmentación
+        institucional y la falta de visión de largo plazo limitan las
+        posibilidades de desarrollo.
+      </p>
 
-
-<section id="pensamiento">
-  <h2>Pensamiento y análisis</h2>
-
-  <p>
-    Publico análisis estratégicos sobre gobernanza territorial,
-    descentralización, planeación prospectiva y decisión pública.
-  </p>
-
-  <ul>
-    <li>
-      <a href="descentralizacion-sin-capacidades.html">
-        La descentralización sin capacidades: el principal riesgo oculto del Estado colombiano
-      </a>
-    </li>
-
-    <li>
-      <a href="gobernar-emergencia.html">
-        Gobernar en modo emergencia: la trampa de la urgencia permanente
-      </a>
-    </li>
-
-    <li>
-      <a href="planeacion-sin-futuro.html">
-        Planeación sin futuro en el nivel local
-      </a>
-    </li>
-
-    <li>
-      <a href="gobernanza-territorial.html">
-        Gobernanza territorial: cuando la técnica y la política dejan de hablarse
-      </a>
-    </li>
-
-    <li>
-      <a href="politica-influencers.html">
-        La política de los influencers: popularidad digital y el riesgo de una democracia superficial
-      </a>
-    </li>
-
-    <li>
-      <a href="hiperpresidencialismo.html">
-        Más allá del presidente: el hiperpresidencialismo y la deuda territorial de la democracia colombiana
-      </a>
-    </li>
-
-    <li>
-      <a href="analisis-bases-plan-nacional-desarrollo-2026-2030.html">
-        Colombia 2026–2030: "La patria milagro". Una lectura crítica de las apuestas del Plan Nacional de Desarrollo.
-      </a>
-    </li>
-
-    <li>
-      <a href="democracias-bajo-presion-democracia-desarrollo.html">
-        Democracias bajo presión: cuando se debilita la democracia, también se reducen las posibilidades de desarrollo
-      </a>
-    </li>
-  </ul>
-</section>
-
-  
-<section id="portafolio">
-  <h2>Trabajo territorial</h2>
-   <p>
-        He acompañado procesos de fortalecimiento decisional en municipios
-        pequeños y medianos, integrando planeación, inversión y gobernanza.
-    </p>
-    <div class="proyectos-grid">
-        <div class="proyecto-card">
-            <strong>Piloto GTD-P – Santa Sofía, Boyacá</strong>
-            <p>
-                Proceso demostrativo de toma de decisiones estratégicas
-                con visión prospectiva.
-            </p>
-        </div>
-        <div class="proyecto-card">
-            <strong>PGIRS – Caldas, Boyacá</strong>
-            <p>
-                Proceso de asesoría y acompañamiento en gestión integral
-                de residuos sólidos.
-            </p>
-        </div>
-        <div class="proyecto-card">
-            <strong>Gestión estratégica de proyectos y desarrollo territorial – Corporación Boyapaz</strong>
-            <p>
-                Acompañamiento técnico y estratégico a procesos de planeación,
-                formulación y gestión de proyectos de desarrollo y paz;
-                fortalecimiento institucional, articulación de alianzas y
-                movilización de recursos para iniciativas de sostenibilidad,
-                transformación territorial y construcción de capacidades locales.
-            </p>
-        </div>
+      <p>
+        Mi trabajo se centra en fortalecer la toma de decisiones públicas,
+        articulando gobernanza, planeación estratégica, prospectiva y
+        capacidades institucionales para orientar transformaciones
+        territoriales con sentido y continuidad.
+      </p>
     </div>
-</section>
-<section id="acompanamiento">
-  <h2>Acompañamiento</h2>
-  <p>No ejecuto proyectos aislados. Acompaño decisiones estratégicas que definen el rumbo de un territorio.</p>
-  <ul>
-    <li>Acompañamiento a decisiones estratégicas territoriales</li>
-    <li>Sistemas de priorización de inversión pública</li>
-    <li>Prospectiva territorial aplicada</li>
-    <li>Fortalecimiento de equipos públicos</li>
-  </ul>
+
+  </div>
 </section>
 
-<section id="contacto">
-  <h2>Contacto estratégico</h2>
-  <p>
-    Este espacio está pensado para conversaciones estratégicas relacionadas con
-    gobernanza territorial, toma de decisiones públicas y fortalecimiento institucional.
-  </p>
-  <p>
-    Email:
-    <a href="mailto:diegopinilla4@gmail.com">
-      diegopinilla4@gmail.com
-    </a>
-  </p>
-  <p>
-    LinkedIn:
-    <a href="https://www.linkedin.com/in/diego-pinilla-murcia/" target="_blank">
-      linkedin.com/in/diego-pinilla-murcia
-    </a>
-  </p>
+<!-- PERFIL -->
+
+<section id="perfil" class="profile-section">
+  <div class="section-inner">
+
+    <div class="section-label">Trayectoria y formación</div>
+
+    <div class="profile-layout">
+
+      <div>
+        <img
+          src="diego-pinilla.jpg"
+          alt="Diego Pinilla Murcia"
+          class="profile-photo"
+        >
+      </div>
+
+      <div class="profile-description">
+
+        <h2>Perfil</h2>
+
+        <p>
+          <strong>Diego Pinilla Murcia</strong><br>
+          Ingeniero civil, especialista en Gestión y Planificación del
+          Desarrollo Urbano y Regional, y magíster en Gobierno y Relaciones
+          Internacionales.
+        </p>
+
+        <p>
+          Mi trayectoria combina experiencia en el sector público,
+          análisis territorial, planeación estratégica y acompañamiento
+          institucional. He participado en procesos de gestión pública,
+          formulación y evaluación de proyectos, sostenibilidad y
+          fortalecimiento de capacidades territoriales.
+        </p>
+
+        <p>
+          Trabajo desde una perspectiva independiente, integrando rigor
+          técnico, ética pública, análisis interdisciplinario y visión
+          de largo plazo.
+        </p>
+
+        <div class="profile-highlight">
+          Mi interés profesional se concentra en mejorar la calidad de las
+          decisiones públicas y fortalecer las capacidades que permiten
+          construir territorios con mayor autonomía, sostenibilidad y
+          oportunidades de desarrollo.
+        </div>
+
+      </div>
+    </div>
+
+  </div>
 </section>
+
+<!-- MARCO GTD-P -->
+
+<section id="gtdp" class="gtd-section">
+  <div class="section-inner">
+
+    <div class="section-label">Enfoque conceptual y metodológico</div>
+
+    <h2>Marco GTD-P</h2>
+
+    <p class="section-intro">
+      El marco <strong>Gobernanza Territorial Democrática y Prospectiva
+      (GTD-P)</strong> es una herramienta para ordenar decisiones públicas
+      complejas en contextos reales, fortalecer las capacidades institucionales
+      y articular la visión de futuro con la gestión territorial.
+    </p>
+
+    <div class="pillars">
+
+      <div class="pillar">
+        <div class="pillar-number">01</div>
+        <strong>Decisión pública profesional</strong>
+        <p>
+          Criterio técnico, evidencia, análisis y estándares claros
+          para mejorar la calidad de las decisiones.
+        </p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-number">02</div>
+        <strong>Gobernanza multinivel</strong>
+        <p>
+          Articulación efectiva entre niveles de gobierno,
+          instituciones y actores territoriales.
+        </p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-number">03</div>
+        <strong>Prospectiva territorial</strong>
+        <p>
+          Interpretación de tendencias, construcción de escenarios
+          y visión de largo plazo aplicada al presente.
+        </p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-number">04</div>
+        <strong>Democracia funcional</strong>
+        <p>
+          Participación ciudadana incidente, deliberación
+          y construcción de legitimidad en las decisiones.
+        </p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-number">05</div>
+        <strong>Ética y confianza</strong>
+        <p>
+          Coherencia institucional, transparencia,
+          responsabilidad y legitimidad pública.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PENSAMIENTO Y ANÁLISIS -->
+
+<section id="pensamiento" class="thinking-section">
+  <div class="section-inner">
+
+    <div class="section-label">Publicaciones y reflexión</div>
+
+    <h2>Pensamiento y análisis</h2>
+
+    <p class="section-intro">
+      Publico análisis estratégicos sobre gobernanza territorial,
+      descentralización, democracia, planeación prospectiva y decisión
+      pública. Un espacio para examinar los desafíos institucionales
+      y territoriales de Colombia.
+    </p>
+
+    <ul class="articles-list">
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="descentralizacion-sin-capacidades.html">
+          La descentralización sin capacidades: el principal riesgo oculto del Estado colombiano
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="gobernar-emergencia.html">
+          Gobernar en modo emergencia: la trampa de la urgencia permanente
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="planeacion-sin-futuro.html">
+          Planeación sin futuro: por qué los municipios gobiernan mirando por el retrovisor
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="gobernanza-territorial.html">
+          Gobernanza territorial: cuando la técnica y la política dejan de hablarse
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="politica-influencers.html">
+          La política de los influencers: popularidad digital y el riesgo de una democracia superficial
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="hiperpresidencialismo.html">
+          Más allá del presidente: el hiperpresidencialismo y la deuda territorial de la democracia colombiana
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="analisis-bases-plan-nacional-desarrollo-2026-2030.html">
+          Colombia 2026–2030: "La patria milagro". Una lectura crítica de las apuestas del Plan Nacional de Desarrollo
+        </a>
+      </li>
+
+      <li>
+        <span class="article-arrow">↗</span>
+        <a href="democracias-bajo-presion-democracia-desarrollo.html">
+          Democracias bajo presión: cuando se debilita la democracia, también se reducen las posibilidades de desarrollo
+        </a>
+      </li>
+
+    </ul>
+
+  </div>
+</section>
+
+<!-- TRABAJO TERRITORIAL -->
+
+<section id="portafolio" class="territory-section">
+  <div class="section-inner">
+
+    <div class="section-label">Experiencia aplicada</div>
+
+    <h2>Trabajo territorial</h2>
+
+    <p class="section-intro">
+      He participado en procesos de fortalecimiento institucional,
+      planeación y desarrollo territorial en municipios y organizaciones
+      de Boyacá, integrando gestión pública, sostenibilidad, articulación
+      de actores y construcción de capacidades locales.
+    </p>
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-category">Gobernanza y planeación</div>
+
+        <h3>Piloto GTD-P | Santa Sofía, Boyacá</h3>
+
+        <p>
+          Proceso demostrativo orientado al fortalecimiento de la toma
+          de decisiones estratégicas en el ámbito municipal, integrando
+          planeación, análisis territorial, articulación institucional
+          y visión prospectiva.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <div class="project-category">Gestión ambiental municipal</div>
+
+        <h3>PGIRS | Caldas, Boyacá</h3>
+
+        <p>
+          Implementación del Plan de Gestión Integral de Residuos Sólidos,
+          mediante acciones de educación ambiental, separación en la fuente,
+          aprovechamiento, jornadas de recolección y fortalecimiento de
+          la gestión municipal de residuos.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <div class="project-category">Fortalecimiento institucional y sostenibilidad</div>
+
+        <h3>Corporación Boyapaz | Planeación y gestión estratégica</h3>
+
+        <p>
+          Acompañamiento técnico y estratégico a procesos de planeación,
+          formulación y gestión de proyectos de desarrollo y paz,
+          fortalecimiento institucional y articulación de alianzas
+          para la movilización de recursos y la sostenibilidad organizacional.
+        </p>
+
+        <p>
+          Participación en el diseño y fortalecimiento del Sistema Integrado
+          de Planeación y Gestión, así como en el codiseño del Observatorio
+          Boyapaz y de un sistema de medición y seguimiento de indicadores
+          para mejorar la gestión de información, el monitoreo de resultados
+          y la toma de decisiones institucionales.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <div class="project-category">Turismo y desarrollo regional</div>
+
+        <h3>Turismo comunitario y desarrollo territorial | Boyacá</h3>
+
+        <p>
+          Acompañamiento y reflexión estratégica sobre el potencial del
+          turismo como actividad de desarrollo territorial, articulando
+          patrimonio cultural, naturaleza, identidad local, participación
+          comunitaria y generación de oportunidades económicas.
+        </p>
+
+        <p>
+          Esta línea incorpora el trabajo de turismo en Chiquinquirá,
+          con énfasis en su potencial como nodo de articulación turística
+          regional, y experiencias de turismo comunitario y de naturaleza
+          en territorios de Boyacá, incluida la Serranía de Las Quinchas.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="territory-note">
+      <p>
+        Estas experiencias reflejan una perspectiva de desarrollo territorial
+        que conecta las capacidades institucionales, la planeación estratégica,
+        la sostenibilidad y las oportunidades económicas locales. El territorio
+        requiere decisiones articuladas, conocimiento de sus dinámicas y
+        organizaciones capaces de convertir sus potencialidades en resultados.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACOMPAÑAMIENTO -->
+
+<section id="acompanamiento" class="support-section">
+  <div class="section-inner">
+
+    <div class="section-label">Servicios profesionales</div>
+
+    <h2>Acompañamiento</h2>
+
+    <p class="section-intro">
+      Acompaño a entidades públicas, organizaciones y actores territoriales
+      en procesos que requieren análisis, orientación técnica y fortalecimiento
+      de capacidades para mejorar la calidad de sus decisiones.
+    </p>
+
+    <div class="support-grid">
+
+      <div class="support-item">
+        <span class="support-mark">01</span>
+        <span>Acompañamiento a decisiones estratégicas territoriales</span>
+      </div>
+
+      <div class="support-item">
+        <span class="support-mark">02</span>
+        <span>Planeación estratégica y prospectiva territorial</span>
+      </div>
+
+      <div class="support-item">
+        <span class="support-mark">03</span>
+        <span>Sistemas de priorización de inversión pública</span>
+      </div>
+
+      <div class="support-item">
+        <span class="support-mark">04</span>
+        <span>Fortalecimiento institucional y gestión organizacional</span>
+      </div>
+
+      <div class="support-item">
+        <span class="support-mark">05</span>
+        <span>Formulación y evaluación de proyectos de desarrollo</span>
+      </div>
+
+      <div class="support-item">
+        <span class="support-mark">06</span>
+        <span>Sistemas de información, indicadores y seguimiento a resultados</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto" class="contact-section">
+  <div class="section-inner">
+
+    <div class="contact-panel">
+
+      <div class="section-label">Conversemos</div>
+
+      <h2>Contacto estratégico</h2>
+
+      <p>
+        Este espacio está pensado para conversaciones profesionales
+        relacionadas con gobernanza territorial, toma de decisiones públicas,
+        planeación estratégica, prospectiva y fortalecimiento institucional.
+      </p>
+
+      <div class="contact-links">
+
+        <a href="mailto:diegopinilla4@gmail.com">
+          ✉ diegopinilla4@gmail.com
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/diego-pinilla-murcia/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn: Diego Pinilla Murcia
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PIE DE PÁGINA -->
 
 <footer>
-  <p>&copy; 2026 Diego Pinilla Murcia – Gobernanza Territorial Democrática y Prospectiva</p>
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      DP CONSULTORÍA TERRITORIAL
+    </div>
+
+    <div class="footer-tagline">
+      Prospectiva · Democracia · Fortalecimiento institucional
+    </div>
+
+    <p>
+      © 2026 Diego Pinilla Murcia. Todos los derechos reservados.
+    </p>
+
+  </div>
 </footer>
 
 </body>
 </html>
+
