@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Análisis sobre la reforma del Estado colombiano, la descentralización, la capacidad institucional y el valor público.">
+  <meta name="author" content="Diego Alonso Pinilla Murcia">
+  <meta name="theme-color" content="#12334a">
+
+  <title>Reducir el Estado no significa gobernar mejor | DP Consultoría Territorial</title>
+
+  <link rel="icon" href="favicon.ico">
+
+  <style>
+    :root {
+      --navy: #12334a;
+      --blue: #2a77bd;
+      --green: #22935f;
+      --light-green: #85aa40;
+      --text: #344451;
+      --muted: #71808b;
+      --light: #f5f8f7;
+      --border: #e3eae7;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--text);
+      font-family: "Nunito", Arial, sans-serif;
+      line-height: 1.8;
+    }
+
+    h1, h2, h3, nav, .brand {
+      font-family: "League Spartan", Arial, sans-serif;
+    }
+
+    .site-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+
+    .header-inner {
+      max-width: 1120px;
+      margin: auto;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .brand img {
+      width: 54px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-family: "Nunito", Arial, sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 22px;
+    }
+
+    nav a {
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: var(--green);
+    }
+
+    .article-hero {
+      background: var(--light);
+      border-bottom: 1px solid var(--border);
+      padding: 76px 24px 68px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .eyebrow {
+      color: var(--green);
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(36px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -1px;
+      margin: 0 0 20px;
+      max-width: 850px;
+    }
+
+    .subtitle {
+      color: #526675;
+      font-size: 21px;
+      line-height: 1.5;
+      max-width: 760px;
+      margin: 0;
+    }
+
+    .article-meta {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .article-meta span::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      background: var(--light-green);
+      border-radius: 50%;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .article-layout {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 65px 24px 90px;
+      display: grid;
+      grid-template-columns: minmax(0, 760px) 220px;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .article-body {
+      min-width: 0;
+    }
+
+    .article-body p {
+      font-size: 17px;
+      line-height: 1.9;
+      margin: 0 0 25px;
+      text-align: justify;
+    }
+
+    .article-body h2 {
+      color: var(--navy);
+      font-size: 27px;
+      line-height: 1.25;
+      margin: 52px 0 20px;
+      padding-left: 17px;
+      border-left: 4px solid var(--green);
+    }
+
+    .article-body h2:first-of-type {
+      margin-top: 42px;
+    }
+
+    .article-sidebar {
+      position: sticky;
+      top: 30px;
+      border-top: 3px solid var(--green);
+      background: var(--light);
+      padding: 24px 20px;
+    }
+
+    .article-sidebar h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin: 0 0 14px;
+    }
+
+    .article-sidebar p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0 0 18px;
+    }
+
+    .sidebar-link {
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .article-footer {
+      max-width: 760px;
+      margin: 0 auto 70px;
+      padding: 30px 24px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-footer p {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    .article-footer a {
+      color: var(--green);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 22px;
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .site-footer {
+      background: var(--navy);
+      color: #dce6eb;
+      padding: 35px 24px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .site-footer p {
+      margin: 5px 0;
+    }
+
+    .site-footer a {
+      color: #b6dcae;
+      text-decoration: none;
+    }
+
+    @media (max-width: 800px) {
+      .header-inner {
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px 18px;
+      }
+
+      .article-hero {
+        padding: 55px 22px;
+      }
+
+      .article-layout {
+        display: block;
+        padding-top: 42px;
+      }
+
+      .article-sidebar {
+        position: static;
+        margin-top: 50px;
+      }
+
+      .article-body p {
+        font-size: 16px;
+        text-align: left;
+      }
+
+      .article-body h2 {
+        font-size: 24px;
+        margin-top: 42px;
+      }
+
+      .article-footer {
+        margin-left: 24px;
+        margin-right: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo-dp.png" alt="DP Consultoría Territorial">
+        <span>
+          DP CONSULTORÍA TERRITORIAL
+          <small>GOBERNANZA Y GESTIÓN PÚBLICA</small>
+        </span>
+      </a>
+
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="index.html#perfil">Perfil</a>
+        <a href="index.html#marco">Marco GTD-P</a>
+        <a href="index.html#pensamiento">Pensamiento</a>
+        <a href="index.html#territorio">Trabajo territorial</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="article-hero">
+    <div class="hero-content">
+      <div class="eyebrow">Pensamiento y análisis · GTD-P</div>
+
+      <h1>Reducir el Estado no significa gobernar mejor</h1>
+
+      <p class="subtitle">
+        Descentralización, capacidad institucional y valor público
+        frente a la reforma propuesta por el Gobierno.
+      </p>
+
+      <div class="article-meta">
+        <span>Diego Alonso Pinilla Murcia</span>
+        <span>27 de diciembre de 2026</span>
+        <span>Análisis institucional</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="article-layout">
+    <article class="article-body">
+
+      <p>La discusión sobre el tamaño del Estado colombiano merece una reflexión que trascienda los porcentajes de reducción burocrática anunciados por el Gobierno. Combatir el clientelismo, eliminar duplicidades, corregir gastos injustificados y mejorar la eficiencia administrativa son propósitos legítimos de cualquier proceso de modernización institucional. Sin embargo, convertir la disminución del aparato estatal en el principal indicador de éxito fiscal supone un riesgo considerable cuando no existe una evaluación suficiente de las funciones que cumplen las entidades, las capacidades que concentran y los servicios que garantizan a la ciudadanía.</p>
+
+      <p>El memorándum presidencial del 26 de diciembre de 2026 plantea una reorganización de amplio alcance que incluye una reducción del 40 % del costo de la estructura burocrática, fusiones ministeriales, supresión de entidades descentralizadas, disminuciones de hasta el 70 % en determinados gastos de contratación y una revisión de la estructura institucional de las Corporaciones Autónomas Regionales. La magnitud de estas decisiones exige una discusión pública sustentada en evidencia, especialmente cuando sus efectos pueden comprometer la prestación de servicios esenciales y la presencia institucional del Estado en los territorios.</p>
+
+      <h2>Eficiencia administrativa y capacidad estatal</h2>
+
+      <p>El análisis de la eficiencia administrativa debe partir de la correspondencia entre los recursos asignados, las competencias legales de cada entidad y los resultados verificables de su gestión. Cualquier decisión de reducción o supresión institucional debe sustentarse en estudios técnicos que identifiquen duplicidades funcionales, cuantifiquen los costos de operación, evalúen la capacidad instalada y determinen los efectos sobre la continuidad, cobertura y calidad de los servicios públicos. Sin esta evaluación, establecer porcentajes generales de reducción carece de justificación suficiente desde los principios de economía, eficacia y responsabilidad que orientan la función administrativa.</p>
+
+      <h2>La contradicción entre descentralización y recentralización</h2>
+
+      <p>La discusión adquiere mayor relevancia cuando se examina la relación entre el memorándum y las propias Bases del Plan Nacional de Desarrollo 2026-2030 del Gobierno de Abelardo de la Espriella, “Colombia, la Patria Milagro”. En ellas se reconoce el centralismo como uno de los problemas estructurales del país y se plantea avanzar hacia un modelo de desarrollo que fortalezca las capacidades institucionales de las regiones, profundice la descentralización de funciones nacionales y consolide mecanismos de gobernanza multinivel.</p>
+
+      <p>El capítulo “Milagro de las Regiones” propone fortalecer las capacidades institucionales y financieras de los gobiernos territoriales, mejorar la articulación entre los distintos niveles de gobierno y avanzar en la transferencia de funciones que permitan prestar servicios con mayor oportunidad y pertinencia territorial. Esta orientación tiene una correspondencia directa con el mandato constitucional de construir un Estado descentralizado y con autonomía de sus entidades territoriales, establecido en los artículos 1, 287 y 288 de la Constitución Política.</p>
+
+      <p>Sin embargo, las disposiciones del memorándum abren la posibilidad de suprimir entidades descentralizadas, trasladar competencias al nivel nacional y concentrar funciones que actualmente ejercen instituciones con responsabilidades y presencia regional. La contradicción es evidente en términos de diseño institucional y merece una explicación del Gobierno. Resulta difícil sostener una agenda de fortalecimiento territorial mientras se promueven decisiones que pueden reducir la autonomía funcional y la capacidad operativa de las instituciones presentes en las regiones.</p>
+
+      <p>La descentralización exige mucho más que distribuir inversiones o establecer dependencias administrativas fuera de Bogotá. Supone transferir competencias, garantizar recursos, fortalecer equipos técnicos y permitir que las decisiones se adopten en los niveles institucionales donde existe conocimiento directo de las necesidades territoriales. Una administración que conserva la decisión, el presupuesto y el control en el nivel central, mientras reduce la capacidad de gestión regional, reproduce las condiciones del centralismo que las propias bases del Plan Nacional de Desarrollo identifican como un obstáculo para el desarrollo.</p>
+
+      <p>Colombia conoce las consecuencias de una presencia estatal insuficiente. Las brechas históricas en infraestructura, educación, salud, justicia y oportunidades económicas han contribuido a la marginalidad de numerosas regiones y han facilitado la expansión de economías ilegales y distintas expresiones del conflicto armado. La construcción de paz y la consolidación institucional requieren precisamente lo contrario de un debilitamiento de las capacidades territoriales. Reducir la presencia efectiva del Estado puede profundizar las condiciones que han impedido que amplios sectores de la población accedan a sus derechos y participen de las oportunidades de desarrollo.</p>
+
+      <h2>Institucionalidad ambiental y autonomía territorial</h2>
+
+      <p>Una preocupación particular merece la eventual reorganización de las Corporaciones Autónomas Regionales. El artículo 23 de la Ley 99 de 1993 las reconoce como entidades públicas con autonomía administrativa y financiera, patrimonio propio y personería jurídica, responsables de administrar el ambiente y los recursos naturales renovables dentro de sus jurisdicciones. Su diseño institucional responde a la diversidad ecológica del país y a la necesidad de ejercer autoridad ambiental con conocimiento y capacidad de intervención territorial.</p>
+
+      <p>Los sistemas hídricos, los bosques, los páramos y los ecosistemas estratégicos requieren decisiones sustentadas en condiciones ambientales específicas que no siempre coinciden con las divisiones político-administrativas. Por esta razón, la autoridad ambiental necesita presencia regional, capacidad técnica y autonomía suficiente para ejercer sus competencias. Trasladar esas responsabilidades al Ministerio de Ambiente supondría concentrar decisiones sobre territorios extensos y ambientalmente diversos en una autoridad nacional, con riesgos de congestión administrativa, mayores tiempos de respuesta y debilitamiento del control ambiental.</p>
+
+      <p>En un país que enfrenta los efectos del cambio climático, la deforestación, la pérdida de biodiversidad y la presión creciente sobre sus recursos naturales, debilitar la institucionalidad ambiental territorial sería una decisión que exige una justificación particularmente rigurosa. Los problemas de corrupción, politización o ineficiencia que puedan presentarse en algunas corporaciones deben enfrentarse mediante controles, transparencia, selección por mérito y rendición de cuentas. La corrección de esas deficiencias requiere fortalecer la capacidad de vigilancia y gestión pública. Cualquier modificación de su estructura debe considerar, además, su régimen jurídico y los límites constitucionales aplicables a su autonomía y competencias.</p>
+
+      <h2>Empleo público, contratación y mérito</h2>
+
+      <p>Otro aspecto que merece atención es la reducción de los gastos de contratación por prestación de servicios. En Colombia, miles de profesionales y trabajadores contratistas participan directamente en la ejecución de políticas públicas, proyectos ambientales, programas sociales, asistencia técnica y actividades operativas indispensables para el funcionamiento institucional. En numerosos municipios, estos profesionales contribuyen a suplir las limitaciones de las plantas de personal y permiten que las entidades mantengan su capacidad de respuesta.</p>
+
+      <p>La contratación estatal presenta problemas que deben corregirse, particularmente cuando se utiliza para encubrir relaciones laborales permanentes, favorecer intereses clientelistas o reproducir vínculos contractuales injustificados. Sin embargo, asumir que la contratación por prestación de servicios constituye, en su conjunto, un gasto prescindible desconoce su contribución efectiva al cumplimiento de las funciones públicas. Una reducción de hasta el 70 % de determinados gastos, sin una identificación previa de las actividades afectadas y de las capacidades que deben preservarse, puede traducirse en pérdida de conocimiento técnico, interrupción de programas y afectación de miles de familias que dependen de estos ingresos.</p>
+
+      <p>La discusión debería conducir a una transformación más profunda del empleo público. Colombia necesita fortalecer la carrera administrativa, garantizar el acceso en condiciones de igualdad, profesionalizar sus instituciones y consolidar sistemas de selección basados en el mérito. El clientelismo no se resuelve eliminando entidades ni reduciendo indiscriminadamente sus equipos de trabajo. Se enfrenta mediante reglas transparentes de acceso al servicio público, controles efectivos, evaluación del desempeño y responsabilidad de los directivos en la administración de los recursos.</p>
+
+      <h2>Ahorro fiscal y responsabilidad institucional</h2>
+
+      <p>La Ley 2646 de 2026 establece una meta de ahorro fiscal acumulado equivalente al 2 % del PIB para 2030. Una aspiración de esta magnitud requiere demostrar de dónde provendrán los recursos y cuáles serán los efectos de las medidas adoptadas. El ahorro efectivo debe calcularse después de descontar los costos de liquidación, indemnizaciones, reorganización, integración tecnológica, litigios y eventuales contrataciones posteriores para mantener las funciones que continúen siendo necesarias. También debe considerar los costos económicos y sociales derivados de una menor capacidad de regulación, fiscalización y prestación de servicios.</p>
+
+      <p>Las facultades extraordinarias concedidas al Ejecutivo tampoco eliminan la obligación de sustentar las decisiones de reorganización mediante estudios técnicos, respetar el ordenamiento constitucional y proteger los derechos laborales. La transformación institucional debe responder a necesidades demostrables de eficiencia y cumplimiento de los fines estatales. La existencia de una meta fiscal no sustituye la obligación de justificar cada intervención ni acredita por sí misma sus beneficios económicos.</p>
+
+      <h2>El Estado que necesita Colombia</h2>
+
+      <p>Colombia necesita modernizar su Estado. Necesita instituciones coordinadas, procesos digitalizados, mejores sistemas de información, presupuestos orientados a resultados, controles rigurosos y una administración pública profesional. También necesita fortalecer su presencia territorial, garantizar la continuidad de los servicios, preservar la capacidad técnica de sus autoridades ambientales y construir condiciones efectivas para que los ciudadanos puedan acceder a la institucionalidad sin que su ubicación geográfica determine la calidad de la atención que reciben.</p>
+
+      <p>La eficiencia pública debe medirse por la capacidad de transformar los recursos disponibles en resultados concretos para la sociedad. Esto implica valorar la cobertura, la oportunidad y la calidad de los servicios, la reducción de las brechas territoriales, la protección de los derechos y la capacidad institucional para resolver problemas colectivos. Una reducción presupuestal puede representar un ahorro contable en el corto plazo, pero si compromete estas capacidades, traslada costos a los ciudadanos y debilita la presencia estatal, su resultado difícilmente podrá considerarse una mejora de la gestión pública.</p>
+
+      <p>La discusión de fondo no consiste en determinar cuánto Estado puede eliminarse, sino qué capacidades institucionales necesita Colombia para garantizar derechos, fortalecer la democracia, cerrar brechas territoriales y promover el desarrollo. La función pública tiene una responsabilidad que trasciende la administración de presupuestos y estructuras organizacionales. Su razón de ser es producir valor público y garantizar que ese valor llegue efectivamente a las personas y comunidades, independientemente de la distancia que las separe de Bogotá.</p>
+
+      <p>Un Estado eficiente es aquel que administra responsablemente sus recursos, cuenta con instituciones capaces de cumplir sus competencias y responde de manera efectiva a las necesidades de la sociedad. Reducir su estructura sin evaluar las consecuencias puede terminar costándole mucho más al país que mantenerla.</p>
+
+      <a class="back-link" href="index.html#pensamiento">
+        ← Volver a Pensamiento y análisis
+      </a>
+
+    </article>
+
+    <aside class="article-sidebar">
+      <h3>DP Consultoría Territorial</h3>
+      <p>
+        Análisis, conocimiento y herramientas para fortalecer la
+        gobernanza territorial, la gestión pública y las decisiones
+        con visión de largo plazo.
+      </p>
+      <a class="sidebar-link" href="index.html#perfil">
+        Conoce el enfoque GTD-P →
+      </a>
+    </aside>
+  </main>
+
+  <section class="article-footer">
+    <p>Diego Alonso Pinilla Murcia</p>
+    <span>Consultoría Territorial · Gobernanza y Gestión Pública</span>
+    <p>
+      <a href="https://www.diegopinilla.co">
+        www.diegopinilla.co
+      </a>
+    </p>
+  </section>
+
+  <footer class="site-footer">
+    <p><strong>DP Consultoría Territorial</strong></p>
+    <p>Prospectiva · Democracia · Fortalecimiento institucional</p>
+    <p>
+      <a href="https://www.diegopinilla.co">diegopinilla.co</a>
+    </p>
+    <p>© 2026. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
